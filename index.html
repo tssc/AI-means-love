@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI-means-love — 人工智能发展史 · A Chronicle of AI</title>
+<meta name="description" content="AI 谐音「爱」。一部记录人工智能发展史、并追问它为普通人带来什么的编年史。AI sounds like love: a chronicle of artificial intelligence and the good it brings.">
+<style>
+  /* ---------- 设计令牌：克制、单一强调色、深浅自适应 ---------- */
+  :root{
+    --bg:#fbfaf7;
+    --surface:#ffffff;
+    --ink:#1c1a17;
+    --muted:#6f6a61;
+    --line:#e7e2d8;
+    --accent:#b4552d;          /* 暖陶红 —— 「爱」的温度 */
+    --accent-soft:#f6e9e2;
+    --chip:#f1ede4;
+    --shadow:0 1px 2px rgba(28,26,23,.05), 0 8px 24px rgba(28,26,23,.05);
+    --serif:"Songti SC","STSong","Noto Serif SC",Georgia,"Times New Roman",serif;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    --mono:ui-monospace,"SF Mono",SFMono-Regular,Menlo,Consolas,monospace;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#16140f;
+      --surface:#201d17;
+      --ink:#f0eadf;
+      --muted:#a79e8d;
+      --line:#37322a;
+      --accent:#e08a5f;
+      --accent-soft:#3a2a20;
+      --chip:#2a261e;
+      --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.35);
+    }
+  }
+
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:var(--sans); font-size:16px; line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--accent); text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:860px; margin:0 auto; padding:0 20px}
+
+  /* ---------- 页首 ---------- */
+  header{padding:72px 0 8px; text-align:center}
+  .kicker{
+    font-size:12px; letter-spacing:.35em; text-transform:uppercase;
+    color:var(--accent); font-weight:600; margin:0 0 14px;
+  }
+  h1{
+    font-family:var(--serif); font-weight:700; letter-spacing:.01em;
+    font-size:clamp(38px,7vw,58px); line-height:1.15; margin:0;
+  }
+  h1 .love{color:var(--accent)}
+  .tagline{
+    font-family:var(--serif); font-size:clamp(16px,2.6vw,20px);
+    color:var(--ink); margin:18px auto 6px; max-width:640px;
+  }
+  .tagline-en{color:var(--muted); font-size:14px; margin:0 auto; max-width:640px}
+  .root{
+    margin:26px auto 0; color:var(--muted); font-size:13px; letter-spacing:.08em;
+  }
+  .root em{font-family:var(--serif); font-style:italic; letter-spacing:.02em}
+
+  /* ---------- 统计 ---------- */
+  .stats{
+    display:flex; flex-wrap:wrap; justify-content:center; gap:12px 40px;
+    margin:38px 0 8px; padding:22px 0;
+    border-top:1px solid var(--line); border-bottom:1px solid var(--line);
+  }
+  .stat{text-align:center; min-width:96px}
+  .stat b{
+    display:block; font-family:var(--serif); font-size:30px; line-height:1.2;
+    font-weight:700; color:var(--ink);
+  }
+  .stat span{font-size:12px; color:var(--muted); letter-spacing:.12em}
+
+  /* ---------- 工具栏 ---------- */
+  .toolbar{padding:26px 0 6px}
+  .toolbar-row{display:flex; gap:10px; flex-wrap:wrap; align-items:center}
+  .search{
+    flex:1 1 260px; display:flex; align-items:center; gap:8px;
+    background:var(--surface); border:1px solid var(--line); border-radius:999px;
+    padding:10px 16px; box-shadow:var(--shadow);
+  }
+  .search svg{flex:0 0 auto; color:var(--muted)}
+  .search input{
+    border:0; outline:0; background:transparent; color:var(--ink);
+    font:inherit; font-size:15px; width:100%;
+  }
+  .search input::placeholder{color:var(--muted)}
+  select, .lang-btn{
+    font:inherit; font-size:14px; color:var(--ink);
+    background:var(--surface); border:1px solid var(--line); border-radius:999px;
+    padding:10px 16px; cursor:pointer; box-shadow:var(--shadow);
+  }
+  .lang-btn{font-weight:600}
+  .lang-btn:hover, select:hover{border-color:var(--accent)}
+  .chips{display:flex; flex-wrap:wrap; gap:8px; margin-top:14px}
+  .chip{
+    font:inherit; font-size:13px; cursor:pointer;
+    background:var(--chip); color:var(--ink);
+    border:1px solid transparent; border-radius:999px; padding:6px 14px;
+  }
+  .chip small{color:var(--muted); margin-left:4px}
+  .chip:hover{border-color:var(--accent)}
+  .chip.active{background:var(--accent); color:#fff}
+  .chip.active small{color:rgba(255,255,255,.75)}
+  .result-line{margin:16px 2px 0; font-size:13px; color:var(--muted)}
+
+  /* ---------- 时间轴 ---------- */
+  main{padding:10px 0 30px}
+  .era{margin-top:44px}
+  .era-head{display:flex; align-items:baseline; gap:14px; margin:0 0 6px}
+  .era-head h2{
+    font-family:var(--serif); font-size:24px; margin:0; font-weight:700;
+  }
+  .era-head .era-count{font-size:12px; color:var(--muted); letter-spacing:.1em}
+  .era-head::after{content:""; flex:1; border-top:1px solid var(--line); transform:translateY(-4px)}
+  .timeline{position:relative; margin:14px 0 0; padding-left:26px}
+  .timeline::before{
+    content:""; position:absolute; left:7px; top:6px; bottom:6px; width:2px;
+    background:var(--line);
+  }
+  .entry{position:relative; padding:10px 0 22px}
+  .entry::before{
+    content:""; position:absolute; left:-26px; top:22px; width:12px; height:12px;
+    border-radius:50%; background:var(--bg); border:3px solid var(--accent);
+  }
+  .card{
+    background:var(--surface); border:1px solid var(--line); border-radius:14px;
+    padding:18px 20px 14px; box-shadow:var(--shadow);
+  }
+  .card .date{
+    font-family:var(--mono); font-size:12.5px; color:var(--accent);
+    letter-spacing:.06em; font-weight:600;
+  }
+  .card h3{
+    font-family:var(--serif); font-size:19px; line-height:1.45;
+    margin:6px 0 8px; font-weight:700;
+  }
+  .card p{margin:0; font-size:15px; color:var(--ink)}
+  .card details{margin-top:12px; border-top:1px dashed var(--line); padding-top:8px}
+  .card summary{
+    cursor:pointer; font-size:12.5px; color:var(--muted); letter-spacing:.06em;
+    list-style:none;
+  }
+  .card summary::-webkit-details-marker{display:none}
+  .card summary::before{content:"＋ "; color:var(--accent)}
+  .card details[open] summary::before{content:"－ "}
+  .card .source{
+    margin-top:8px; font-size:12.5px; line-height:1.7; color:var(--muted);
+    word-break:break-word;
+  }
+
+  .empty,.notice{
+    text-align:center; color:var(--muted); padding:56px 20px; font-size:15px;
+  }
+  .notice{
+    background:var(--accent-soft); border:1px solid var(--line); border-radius:14px;
+    margin:40px 0; color:var(--ink);
+  }
+
+  /* ---------- 页脚 ---------- */
+  footer{
+    border-top:1px solid var(--line); margin-top:30px; padding:34px 0 48px;
+    text-align:center; color:var(--muted); font-size:13.5px;
+  }
+  footer .root-line{font-family:var(--serif); font-style:italic; font-size:15px; color:var(--ink)}
+  footer p{margin:6px 0}
+
+  @media (max-width:560px){
+    header{padding-top:48px}
+    .stats{gap:14px 22px}
+    .stat{min-width:70px}
+    .stat b{font-size:24px}
+    .card{padding:16px 16px 12px}
+    .timeline{padding-left:22px}
+    .entry::before{left:-22px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <p class="kicker">AI · 爱 · Love</p>
+    <h1>AI-means-<span class="love">love</span></h1>
+    <p class="tagline" id="tagline">AI 谐音「爱」——记录人工智能走过的路，也追问它为普通人带来了什么。</p>
+    <p class="tagline-en" id="taglineEn">AI sounds like “love” in Chinese: a chronicle of artificial intelligence, and of the good it brings to ordinary lives.</p>
+    <p class="root"><em>Stay hungry. Stay foolish.</em> · <em>Simplicity is the ultimate sophistication.</em></p>
+  </header>
+
+  <!-- 统计：数字由 JS 从 data/events.json 动态填充 -->
+  <section class="stats" aria-label="statistics">
+    <div class="stat"><b id="statCount">–</b><span id="statCountLabel">编年条目</span></div>
+    <div class="stat"><b id="statYears">–</b><span id="statYearsLabel">覆盖年份</span></div>
+    <div class="stat"><b>10</b><span id="statLangsLabel">语言版本</span></div>
+    <div class="stat"><b id="statUpdated">–</b><span id="statUpdatedLabel">最近更新</span></div>
+  </section>
+
+  <!-- 工具栏：搜索 / 年份 / 语言切换 / 时代筛选 -->
+  <section class="toolbar">
+    <div class="toolbar-row">
+      <label class="search">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="m21 21-4.3-4.3"></path></svg>
+        <input id="search" type="search" autocomplete="off">
+      </label>
+      <select id="yearSelect" aria-label="year"></select>
+      <button class="lang-btn" id="langBtn" type="button">EN</button>
+    </div>
+    <div class="chips" id="eraChips"></div>
+    <p class="result-line" id="resultLine"></p>
+  </section>
+
+  <main id="main">
+    <p class="empty" id="loading">正在加载编年史…</p>
+  </main>
+
+  <footer>
+    <p class="root-line">Stay hungry. Stay foolish.</p>
+    <p id="footerNote">每一条记录，都回答两个问题：发生了什么，以及——它带来的善。</p>
+    <p><a href="https://github.com/tssc/AI-means-love" target="_blank" rel="noopener">github.com/tssc/AI-means-love</a></p>
+  </footer>
+
+</div>
+
+<script>
+"use strict";
+/* ============================================================
+   AI-means-love · 可搜索网页时间轴
+   数据：data/events.json（相对路径，GitHub Pages 根目录可达）
+   字段：date / title / era / summary / source_status / title_en / summary_en
+   ============================================================ */
+
+/* ---------- 界面文案（中英） ---------- */
+const I18N = {
+  zh: {
+    tagline: "AI 谐音「爱」——记录人工智能走过的路，也追问它为普通人带来了什么。",
+    taglineEn: "AI sounds like “love” in Chinese: a chronicle of artificial intelligence, and of the good it brings to ordinary lives.",
+    statCount: "编年条目", statYears: "覆盖年份", statLangs: "语言版本", statUpdated: "最近更新",
+    searchPh: "搜索标题或摘要（中英均可）…",
+    allEras: "全部时代", allYears: "全部年份",
+    sourceLabel: "来源与核查",
+    result: (n, total) => `显示 ${n} / ${total} 条`,
+    empty: "没有符合条件的条目。换个关键词，或清除筛选试试。",
+    loading: "正在加载编年史…",
+    footerNote: "每一条记录，都回答两个问题：发生了什么，以及——它带来的善。",
+    loadFail: "没能加载 data/events.json。如果你是直接打开本地文件（file://），浏览器会拦截数据读取——请通过 GitHub Pages 或本地服务器（如 python3 -m http.server）打开本页。数据与完整时间线在 GitHub 仓库中：",
+    langBtn: "EN"
+  },
+  en: {
+    tagline: "AI sounds like “love” in Chinese — a chronicle of the road artificial intelligence has travelled, and of what it brings to ordinary lives.",
+    taglineEn: "AI 谐音「爱」：记录人工智能走过的路，也追问它为普通人带来了什么。",
+    statCount: "Entries", statYears: "Years covered", statLangs: "Languages", statUpdated: "Last updated",
+    searchPh: "Search titles and summaries (Chinese or English)…",
+    allEras: "All eras", allYears: "All years",
+    sourceLabel: "Sources & verification",
+    result: (n, total) => `Showing ${n} of ${total} entries`,
+    empty: "No entries match. Try another keyword, or clear the filters.",
+    loading: "Loading the chronicle…",
+    footerNote: "Every entry answers two questions: what happened, and the good it brings.",
+    loadFail: "Could not load data/events.json. If you opened this file directly (file://), the browser blocks data reads — please open it via GitHub Pages or a local server (e.g. python3 -m http.server). The data and full timeline live in the GitHub repository:",
+    langBtn: "中文"
+  }
+};
+
+/* 时代名英译（JSON 中 era 为中文；未知时代回退原文） */
+const ERA_EN = {
+  "萌芽": "Dawn",
+  "探索与寒冬": "Exploration & Winters",
+  "机器学习崛起": "The Rise of Machine Learning",
+  "爆发前夜": "On the Eve",
+  "生成式爆发": "The Generative Explosion",
+  "智能体与科学": "Agents & Science",
+  "个人智能体时代": "The Personal-Agent Era"
+};
+
+/* ---------- 状态 ---------- */
+let lang = "zh";            // 界面语言：zh | en
+let events = [];            // 全部条目
+let activeEra = "";         // "" = 全部
+let activeYear = "";        // "" = 全部
+let query = "";
+
+/* ---------- DOM ---------- */
+const $ = (id) => document.getElementById(id);
+const els = {
+  tagline: $("tagline"), taglineEn: $("taglineEn"),
+  statCount: $("statCount"), statYears: $("statYears"), statUpdated: $("statUpdated"),
+  statCountLabel: $("statCountLabel"), statYearsLabel: $("statYearsLabel"),
+  statLangsLabel: $("statLangsLabel"), statUpdatedLabel: $("statUpdatedLabel"),
+  search: $("search"), yearSelect: $("yearSelect"), langBtn: $("langBtn"),
+  eraChips: $("eraChips"), resultLine: $("resultLine"), main: $("main"),
+  footerNote: $("footerNote")
+};
+
+/* ---------- 工具 ---------- */
+function esc(s) {
+  return String(s ?? "").replace(/[&<>"']/g, (c) => ({
+    "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+  }[c]));
+}
+const eraName = (era) => (lang === "en" ? (ERA_EN[era] || era) : era);
+const titleOf = (e) => (lang === "en" ? (e.title_en || e.title) : e.title);
+const summaryOf = (e) => (lang === "en" ? (e.summary_en || e.summary) : e.summary);
+
+/* ---------- 加载数据 ---------- */
+async function load() {
+  try {
+    const res = await fetch("data/events.json");
+    if (!res.ok) throw new Error("HTTP " + res.status);
+    const data = await res.json();
+    events = Array.isArray(data.events) ? data.events : [];
+    renderStats(data);
+    buildFilters();
+    applyLang();   // 设置界面文案并渲染列表
+  } catch (err) {
+    showLoadFailure();
+  }
+}
+
+function showLoadFailure() {
+  const t = I18N[lang];
+  els.main.innerHTML =
+    `<div class="notice">${esc(t.loadFail)}<br>` +
+    `<a href="https://github.com/tssc/AI-means-love" target="_blank" rel="noopener">github.com/tssc/AI-means-love</a></div>`;
+  els.resultLine.textContent = "";
+}
+
+/* ---------- 统计 ---------- */
+function renderStats(data) {
+  els.statCount.textContent = data.count ?? events.length;
+  const years = events.map((e) => String(e.date).slice(0, 4)).filter(Boolean);
+  if (years.length) {
+    els.statYears.textContent = `${Math.min(...years)}–${Math.max(...years)}`;
+  }
+  els.statUpdated.textContent = data.updated || "–";
+}
+
+/* ---------- 筛选控件 ---------- */
+function buildFilters() {
+  /* 时代 chips：按数据中首次出现的顺序 */
+  const eraCounts = new Map();
+  for (const e of events) eraCounts.set(e.era, (eraCounts.get(e.era) || 0) + 1);
+  els.eraChips.innerHTML = "";
+  const mkChip = (value, label, count) => {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "chip" + (activeEra === value ? " active" : "");
+    b.innerHTML = `${esc(label)}<small>${count}</small>`;
+    b.addEventListener("click", () => { activeEra = value; buildFilters(); render(); });
+    return b;
+  };
+  els.eraChips.appendChild(mkChip("", I18N[lang].allEras, events.length));
+  for (const [era, n] of eraCounts) {
+    els.eraChips.appendChild(mkChip(era, eraName(era), n));
+  }
+
+  /* 年份下拉：降序 */
+  const years = [...new Set(events.map((e) => String(e.date).slice(0, 4)))].sort().reverse();
+  els.yearSelect.innerHTML =
+    `<option value="">${esc(I18N[lang].allYears)}</option>` +
+    years.map((y) => `<option value="${esc(y)}">${esc(y)}</option>`).join("");
+  els.yearSelect.value = activeYear;
+}
+
+/* ---------- 过滤与渲染 ---------- */
+function filtered() {
+  const q = query.trim().toLowerCase();
+  return events.filter((e) => {
+    if (activeEra && e.era !== activeEra) return false;
+    if (activeYear && String(e.date).slice(0, 4) !== activeYear) return false;
+    if (q) {
+      /* 中英标题与摘要都搜，与界面语言无关 */
+      const hay = [e.title, e.summary, e.title_en, e.summary_en, e.date, e.era]
+        .join("\n").toLowerCase();
+      if (!hay.includes(q)) return false;
+    }
+    return true;
+  });
+}
+
+function render() {
+  const t = I18N[lang];
+  const list = filtered();
+  els.resultLine.textContent = t.result(list.length, events.length);
+  if (!list.length) {
+    els.main.innerHTML = `<p class="empty">${esc(t.empty)}</p>`;
+    return;
+  }
+
+  /* 按 era 分组（保持数据中的时代顺序），组内保持日期序 */
+  const groups = [];
+  const byEra = new Map();
+  for (const e of list) {
+    if (!byEra.has(e.era)) { byEra.set(e.era, []); groups.push(e.era); }
+    byEra.get(e.era).push(e);
+  }
+
+  els.main.innerHTML = groups.map((era) => {
+    const items = byEra.get(era);
+    const cards = items.map((e) => `
+      <article class="entry">
+        <div class="card">
+          <div class="date">${esc(e.date)}</div>
+          <h3>${esc(titleOf(e))}</h3>
+          <p>${esc(summaryOf(e))}</p>
+          ${e.source_status ? `<details><summary>${esc(t.sourceLabel)}</summary><div class="source">${esc(e.source_status)}</div></details>` : ""}
+        </div>
+      </article>`).join("");
+    return `
+      <section class="era">
+        <div class="era-head"><h2>${esc(eraName(era))}</h2><span class="era-count">${items.length}</span></div>
+        <div class="timeline">${cards}</div>
+      </section>`;
+  }).join("");
+}
+
+/* ---------- 语言切换 ---------- */
+function applyLang() {
+  const t = I18N[lang];
+  document.documentElement.lang = lang === "en" ? "en" : "zh-CN";
+  els.tagline.textContent = t.tagline;
+  els.taglineEn.textContent = t.taglineEn;
+  els.statCountLabel.textContent = t.statCount;
+  els.statYearsLabel.textContent = t.statYears;
+  els.statLangsLabel.textContent = t.statLangs;
+  els.statUpdatedLabel.textContent = t.statUpdated;
+  els.search.placeholder = t.searchPh;
+  els.langBtn.textContent = t.langBtn;
+  els.footerNote.textContent = t.footerNote;
+  buildFilters();
+  render();
+}
+
+/* ---------- 事件绑定 ---------- */
+els.search.addEventListener("input", (ev) => { query = ev.target.value; render(); });
+els.yearSelect.addEventListener("change", (ev) => { activeYear = ev.target.value; render(); });
+els.langBtn.addEventListener("click", () => { lang = lang === "zh" ? "en" : "zh"; applyLang(); });
+
+/* ---------- 启动 ---------- */
+els.main.innerHTML = `<p class="empty">${esc(I18N[lang].loading)}</p>`;
+load();
+</script>
+</body>
+</html>

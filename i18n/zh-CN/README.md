@@ -2,6 +2,8 @@
 
 ![AI-means-love](../../assets/banner.svg)
 
+[![Validate](https://github.com/tssc/AI-means-love/actions/workflows/validate.yml/badge.svg)](https://github.com/tssc/AI-means-love/actions/workflows/validate.yml)
+
 [EN](../../README.md) · **ZH-CN** · [ZH-TW](../zh-TW/README.md) · [JA](../ja/README.md) · [KO](../ko/README.md) · [ES](../es/README.md) · [FR](../fr/README.md) · [DE](../de/README.md) · [PT](../pt-BR/README.md) · [RU](../ru/README.md)
 
 > **我们的根基：Stay hungry. Stay foolish.** · *Simplicity is the ultimate sophistication.（至繁归于至简）* — Steve Jobs
@@ -55,15 +57,37 @@
 
 每条收录必须满足：**官方来源优先 + 至少一个独立来源交叉核对**。详见 `docs/DAILY_UPDATE.md`。
 
+## 使用这份数据
+
+- **浏览**——可搜索的网页时间轴：**https://tssc.github.io/AI-means-love/**（搜索、时代/年份筛选、中英切换）。
+- **查询**——零依赖命令行工具：
+
+  ```bash
+  git clone https://github.com/tssc/AI-means-love.git
+  cd AI-means-love
+  python3 tools/aiml.py stats
+  python3 tools/aiml.py search Transformer
+  python3 tools/aiml.py list --year 2026
+  python3 tools/aiml.py export --format csv --out events.csv
+  ```
+
+- **在其上构建**——`data/events.json` 是规范数据集，格式契约见 `data/events.schema.json`；每次推送都由 `scripts/validate.py`（结构、计数、五语一致性、日期序）与 pytest 测试在 CI 中自动校验。
+- **复用**——这是一份开放数据集：图表、视频、推送、研究都欢迎使用。复用时请保留来源说明（`source_status`），让核查记录随数据一起走。
+
 ## 项目结构
 
 ```
 AI-means-love/
 ├── README.md / TIMELINE.md   # 英文主版（默认，canonical source）
+├── index.html                  # 可搜索网页时间轴（GitHub Pages）
 ├── i18n/<语言>/               # 各语言 README + TIMELINE 镜像
 ├── data/
-│   └── events.json    # 结构化事件数据（与 TIMELINE 同步）
-├── daily/             # 每日一记
+│   ├── events.json        # 结构化事件数据（与 TIMELINE 同步）
+│   └── events.schema.json # 数据格式契约（JSON Schema）
+├── tools/aiml.py           # 命令行工具：list · search · show · stats · export
+├── scripts/validate.py     # 数据校验（CI 自动运行）
+├── tests/                  # pytest 测试
+├── daily/                  # 每日一记
 └── docs/
     ├── DAILY_UPDATE.md  # 每日更新机制、模板与核查规则
     └── I18N.md          # 多语言规范与同步状态
@@ -78,7 +102,11 @@ AI-means-love/
 
 ## 参与方式
 
-发现日期错误、遗漏的重要节点、或有更好的来源，欢迎提 Issue / PR：附上日期、出处链接和一句话说明即可。
+发现日期错误、遗漏的重要节点、或有更好的来源，欢迎提 Issue / PR：附上日期、出处链接和一句话说明即可。完整的核查规则与数据格式见 [CONTRIBUTING.md](../../CONTRIBUTING.md)，项目变更记录见 [CHANGELOG.md](../../CHANGELOG.md)。
+
+## 许可证
+
+内容与数据（时间线、条目、数据集、文档与图片）采用 [CC BY 4.0](../../LICENSE-CONTENT.md)（署名即可自由使用）；代码（工具、脚本、测试与网页）采用 [MIT](../../LICENSE)。
 
 ## 我们推荐的 GitHub 项目
 
@@ -98,8 +126,9 @@ AI-means-love/
 - [x] 历史回填 v1：1950–2026，共 79 个节点（2026-10-26）
 - [x] 推送至 GitHub 仓库并公开（2026-10-26，https://github.com/tssc/AI-means-love）
 - [x] 多语言：10 种语言，英文为默认源语言（2026-10-26）
-- [x] 每日更新机制常态化（每日 21:00 自动备稿，先给维护者看、批准后发布）
-- [ ] 未来：生成可视化网页时间轴；每日一记同步改编为短视频 / 图文
+- [x] 每日更新机制常态化（每日 21:00 双来源核查后提交）
+- [x] v1.0.0：开放数据集 + 命令行工具 + CI 校验 + 可搜索网页时间轴（2026-12-18）
+- [ ] 未来：每日一记同步改编为短视频 / 图文
 
 ---
 *Maintained daily. Because the world is progressing — 世界在进步。*

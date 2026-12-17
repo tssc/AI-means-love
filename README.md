@@ -2,6 +2,8 @@
 
 ![AI-means-love](assets/banner.svg)
 
+[![Validate](https://github.com/tssc/AI-means-love/actions/workflows/validate.yml/badge.svg)](https://github.com/tssc/AI-means-love/actions/workflows/validate.yml)
+
 **EN** · [ZH-CN](i18n/zh-CN/README.md) · [ZH-TW](i18n/zh-TW/README.md) · [JA](i18n/ja/README.md) · [KO](i18n/ko/README.md) · [ES](i18n/es/README.md) · [FR](i18n/fr/README.md) · [DE](i18n/de/README.md) · [PT](i18n/pt-BR/README.md) · [RU](i18n/ru/README.md)
 
 > **Our foundation: Stay hungry. Stay foolish.** · *Simplicity is the ultimate sophistication.* — Steve Jobs
@@ -55,15 +57,37 @@ The main timeline stays AI-only. In a side room we keep the security history beh
 
 Every entry requires an **official source first, plus at least one independent source** for cross-checking. See `docs/DAILY_UPDATE.md` and the multilingual rules in `docs/I18N.md`.
 
+## Use the data
+
+- **Browse it** — the searchable web timeline: **https://tssc.github.io/AI-means-love/** (search, era/year filters, EN/中文 toggle).
+- **Query it** — a zero-dependency CLI over the dataset:
+
+  ```bash
+  git clone https://github.com/tssc/AI-means-love.git
+  cd AI-means-love
+  python3 tools/aiml.py stats
+  python3 tools/aiml.py search Transformer
+  python3 tools/aiml.py list --year 2026 --lang en
+  python3 tools/aiml.py export --format csv --out events.csv
+  ```
+
+- **Build on it** — `data/events.json` is the canonical dataset; its contract is `data/events.schema.json`. Every push is checked by `scripts/validate.py` (schema, count, five-language parity, date order) and the pytest suite in CI.
+- **Reuse it** — the chronicle is an open dataset: charts, videos, digests, and research are welcome. Please keep the source notes (`source_status`) attached so the verification travels with the data.
+
 ## Repository structure
 
 ```
 AI-means-love/
 ├── README.md / TIMELINE.md     # English (canonical source)
+├── index.html                  # Searchable web timeline (GitHub Pages)
 ├── FAMILY.md / LOGOS.md        # Family tree + logo evolution (EN + ZH-CN)
 ├── HEISTS.md                   # Side chronicle: the great crypto heists (EN + ZH-CN; not in the timeline)
 ├── i18n/<locale>/              # README + TIMELINE per language
 ├── data/events.json            # Structured events (canonical)
+├── data/events.schema.json     # Dataset contract (JSON Schema)
+├── tools/aiml.py               # CLI: list · search · show · stats · export
+├── scripts/validate.py         # Data validation (runs in CI)
+├── tests/                      # pytest suite
 ├── daily/                      # One entry per day
 ├── assets/                     # Banner and images
 └── docs/                       # DAILY_UPDATE.md · I18N.md
@@ -83,7 +107,7 @@ English is the canonical source; other languages sync from it under the rules in
 
 ## Contributing
 
-Spotted a wrong date, a missing milestone, or a better source? Open an Issue or PR with the date, a source link and one sentence of explanation.
+Spotted a wrong date, a missing milestone, or a better source? Open an Issue or PR with the date, a source link and one sentence of explanation. The full verification rules and data format are in [CONTRIBUTING.md](CONTRIBUTING.md); project changes are tracked in [CHANGELOG.md](CHANGELOG.md).
 
 ## Projects we love
 
@@ -98,15 +122,19 @@ Six projects that share this chronicle's spirit — open, generous, and useful t
 
 *Rotated occasionally — know a project that belongs here? Suggest it in an Issue.*
 
+## License
+
+Content and data (timelines, entries, dataset, docs, images) are licensed under [CC BY 4.0](LICENSE-CONTENT.md) — free to use with attribution. Code (tools, scripts, tests, website) is licensed under [MIT](LICENSE).
+
 ## Status
 
 - [x] Backfill v1: 1950–2026, 79 entries (2026-10-26)
 - [x] Published on GitHub (2026-10-26, https://github.com/tssc/AI-means-love)
 - [x] Multilingual: 10 languages, English canonical (2026-10-26)
 - [x] Homepage recommends six kindred open-source projects — see "Projects we love" below (2026-10-26)
-- [ ] Daily updates running (every day at 21:00 CST a draft is prepared and reviewed before publishing)
+- [x] Daily updates running (every day at 21:00 CST an entry is verified against two sources and submitted)
 - [x] Visual pages: the AI family tree (image + 21s video tour) and logo evolution (2026-10-28)
-- [ ] Next: a visual timeline website
+- [x] v1.0.0: open dataset + CLI + CI validation + searchable web timeline (2026-12-18)
 
 ---
 *Maintained daily. Because the world is progressing.*
