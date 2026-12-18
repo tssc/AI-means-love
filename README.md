@@ -20,7 +20,7 @@ A living, verifiable **chronicle of AI history**: first backfilled from the 1950
 
 One trunk, five families — every model has ancestors. The trunk runs from the 1950 Turing Test to AlphaGo; the red node is the **2017 Transformer**, the big bang almost everything alive today descends from. Five families grow out of it: **GPT · Open · China · Creative · Agents & Science**.
 
-▶ [Watch the 21-second tour](assets/family-tree-tour.mp4) · [Read the family stories →](FAMILY.md)
+▶ [Watch the 18-second tour](assets/family-tree-tour.mp4) · [Read the family stories →](FAMILY.md)
 
 ## 🎨 Logo Evolution
 

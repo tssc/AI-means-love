@@ -1,140 +1,615 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="2920" height="1720" viewBox="0 0 2920 1720">
-<rect width="2920" height="1720" fill="#ffffff"/>
-<text x="1460" y="86" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="58" font-weight="700" fill="#111111">THE AI FAMILY TREE · AI 族谱</text>
-<text x="1460" y="140" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="27" fill="#888888">One trunk, five families — every model has ancestors. 一棵主干，五个家族——每个模型都有祖先。</text>
-<line x1="265" y1="320" x2="265" y2="835" stroke="#cccccc" stroke-width="8"/>
-<rect x="90" y="300" width="350" height="92" rx="16" fill="#343a40"/>
-<text x="265.0" y="340.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="24" fill="#ffffff" opacity="0.85">1950</text>
-<text x="265.0" y="378.0" text-anchor="middle" textLength="326" lengthAdjust="spacingAndGlyphs" font-family="Helvetica, Arial, sans-serif" font-size="27" font-weight="700" fill="#ffffff">Turing Test 图灵测试</text>
-<rect x="90" y="450" width="350" height="92" rx="16" fill="#343a40"/>
-<text x="265.0" y="490.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="24" fill="#ffffff" opacity="0.85">1957</text>
-<text x="265.0" y="528.0" text-anchor="middle" textLength="326" lengthAdjust="spacingAndGlyphs" font-family="Helvetica, Arial, sans-serif" font-size="27" font-weight="700" fill="#ffffff">Perceptron 感知机</text>
-<rect x="90" y="600" width="350" height="92" rx="16" fill="#343a40"/>
-<text x="265.0" y="640.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="24" fill="#ffffff" opacity="0.85">1986</text>
-<text x="265.0" y="678.0" text-anchor="middle" textLength="326" lengthAdjust="spacingAndGlyphs" font-family="Helvetica, Arial, sans-serif" font-size="27" font-weight="700" fill="#ffffff">Backprop 反向传播</text>
-<rect x="90" y="750" width="350" height="92" rx="16" fill="#343a40"/>
-<text x="265.0" y="790.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="24" fill="#ffffff" opacity="0.85">2006</text>
-<text x="265.0" y="828.0" text-anchor="middle" textLength="326" lengthAdjust="spacingAndGlyphs" font-family="Helvetica, Arial, sans-serif" font-size="27" font-weight="700" fill="#ffffff">Deep Learning 复兴</text>
-<rect x="90" y="900" width="350" height="92" rx="16" fill="#343a40"/>
-<text x="265.0" y="940.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="24" fill="#ffffff" opacity="0.85">2012</text>
-<text x="265.0" y="978.0" text-anchor="middle" textLength="326" lengthAdjust="spacingAndGlyphs" font-family="Helvetica, Arial, sans-serif" font-size="27" font-weight="700" fill="#ffffff">AlexNet</text>
-<rect x="90" y="1050" width="350" height="92" rx="16" fill="#343a40"/>
-<text x="265.0" y="1090.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="24" fill="#ffffff" opacity="0.85">2016</text>
-<text x="265.0" y="1128.0" text-anchor="middle" textLength="326" lengthAdjust="spacingAndGlyphs" font-family="Helvetica, Arial, sans-serif" font-size="27" font-weight="700" fill="#ffffff">AlphaGo</text>
-<rect x="580" y="760" width="460" height="150" rx="16" fill="#e0245e"/>
-<text x="810.0" y="829.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="25" fill="#ffffff" opacity="0.85">2017 · THE BIG BANG 大爆炸</text>
-<text x="810.0" y="867.0" text-anchor="middle" textLength="436" lengthAdjust="spacingAndGlyphs" font-family="Helvetica, Arial, sans-serif" font-size="40" font-weight="700" fill="#ffffff">TRANSFORMER</text>
-<line x1="440" y1="835" x2="580" y2="835" stroke="#e0245e" stroke-width="7"/>
-<text x="1180" y="184" font-family="Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#e8710a">GPT 家族 · The GPT Family</text>
-<line x1="1040" y1="835" x2="1140" y2="835" stroke="#e8710a" stroke-width="4"/>
-<line x1="1140" y1="835" x2="1140" y2="256" stroke="#e8710a" stroke-width="4"/>
-<line x1="1140" y1="256" x2="1180" y2="256" stroke="#e8710a" stroke-width="4"/>
-<rect x="1180" y="210" width="300" height="92" rx="16" fill="#e8710a"/>
-<text x="1330.0" y="250.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="24" fill="#ffffff" opacity="0.85">2018</text>
-<text x="1330.0" y="288.0" text-anchor="middle" textLength="276" lengthAdjust="spacingAndGlyphs" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff">GPT-1</text>
-<line x1="1480" y1="256" x2="1508" y2="256" stroke="#e8710a" stroke-width="5"/>
-<rect x="1508" y="210" width="300" height="92" rx="16" fill="#e8710a"/>
-<text x="1658.0" y="250.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="24" fill="#ffffff" opacity="0.85">2020</text>
-<text x="1658.0" y="288.0" text-anchor="middle" textLength="276" lengthAdjust="spacingAndGlyphs" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff">GPT-3</text>
-<line x1="1808" y1="256" x2="1836" y2="256" stroke="#e8710a" stroke-width="5"/>
-<rect x="1836" y="210" width="300" height="92" rx="16" fill="#e8710a"/>
-<text x="1986.0" y="250.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="24" fill="#ffffff" opacity="0.85">2022</text>
-<text x="1986.0" y="288.0" text-anchor="middle" textLength="276" lengthAdjust="spacingAndGlyphs" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff">ChatGPT</text>
-<line x1="2136" y1="256" x2="2164" y2="256" stroke="#e8710a" stroke-width="5"/>
-<rect x="2164" y="210" width="300" height="92" rx="16" fill="#e8710a"/>
-<text x="2314.0" y="250.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="24" fill="#ffffff" opacity="0.85">2023</text>
-<text x="2314.0" y="288.0" text-anchor="middle" textLength="276" lengthAdjust="spacingAndGlyphs" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff">GPT-4</text>
-<line x1="2464" y1="256" x2="2492" y2="256" stroke="#e8710a" stroke-width="5"/>
-<rect x="2492" y="210" width="300" height="92" rx="16" fill="#e8710a"/>
-<text x="2642.0" y="250.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="24" fill="#ffffff" opacity="0.85">2024</text>
-<text x="2642.0" y="288.0" text-anchor="middle" textLength="276" lengthAdjust="spacingAndGlyphs" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff">GPT-4o</text>
-<text x="1180" y="484" font-family="Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#1a9850">开源家族 · The Open Family</text>
-<line x1="1040" y1="835" x2="1140" y2="835" stroke="#1a9850" stroke-width="4"/>
-<line x1="1140" y1="835" x2="1140" y2="556" stroke="#1a9850" stroke-width="4"/>
-<line x1="1140" y1="556" x2="1180" y2="556" stroke="#1a9850" stroke-width="4"/>
-<rect x="1180" y="510" width="300" height="92" rx="16" fill="#1a9850"/>
-<text x="1330.0" y="550.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="24" fill="#ffffff" opacity="0.85">2015</text>
-<text x="1330.0" y="588.0" text-anchor="middle" textLength="276" lengthAdjust="spacingAndGlyphs" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff">TensorFlow</text>
-<line x1="1480" y1="556" x2="1508" y2="556" stroke="#1a9850" stroke-width="5"/>
-<rect x="1508" y="510" width="300" height="92" rx="16" fill="#1a9850"/>
-<text x="1658.0" y="550.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="24" fill="#ffffff" opacity="0.85">2023</text>
-<text x="1658.0" y="588.0" text-anchor="middle" textLength="276" lengthAdjust="spacingAndGlyphs" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff">LLaMA</text>
-<line x1="1808" y1="556" x2="1836" y2="556" stroke="#1a9850" stroke-width="5"/>
-<rect x="1836" y="510" width="300" height="92" rx="16" fill="#1a9850"/>
-<text x="1986.0" y="550.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="24" fill="#ffffff" opacity="0.85">2023</text>
-<text x="1986.0" y="588.0" text-anchor="middle" textLength="276" lengthAdjust="spacingAndGlyphs" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff">Llama 2</text>
-<line x1="2136" y1="556" x2="2164" y2="556" stroke="#1a9850" stroke-width="5"/>
-<rect x="2164" y="510" width="300" height="92" rx="16" fill="#1a9850"/>
-<text x="2314.0" y="550.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="24" fill="#ffffff" opacity="0.85">2025</text>
-<text x="2314.0" y="588.0" text-anchor="middle" textLength="276" lengthAdjust="spacingAndGlyphs" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff">DeepSeek-R1</text>
-<line x1="2464" y1="556" x2="2492" y2="556" stroke="#1a9850" stroke-width="5"/>
-<rect x="2492" y="510" width="300" height="92" rx="16" fill="#1a9850"/>
-<text x="2642.0" y="550.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="24" fill="#ffffff" opacity="0.85">2026</text>
-<text x="2642.0" y="588.0" text-anchor="middle" textLength="276" lengthAdjust="spacingAndGlyphs" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff">Muse Spark Open</text>
-<text x="1180" y="784" font-family="Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#d6336c">中国家族 · The China Family</text>
-<line x1="1040" y1="835" x2="1140" y2="835" stroke="#d6336c" stroke-width="4"/>
-<line x1="1140" y1="835" x2="1140" y2="856" stroke="#d6336c" stroke-width="4"/>
-<line x1="1140" y1="856" x2="1180" y2="856" stroke="#d6336c" stroke-width="4"/>
-<rect x="1180" y="810" width="300" height="92" rx="16" fill="#d6336c"/>
-<text x="1330.0" y="850.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="24" fill="#ffffff" opacity="0.85">2023</text>
-<text x="1330.0" y="888.0" text-anchor="middle" textLength="276" lengthAdjust="spacingAndGlyphs" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff">文心一言 ERNIE</text>
-<line x1="1480" y1="856" x2="1508" y2="856" stroke="#d6336c" stroke-width="5"/>
-<rect x="1508" y="810" width="300" height="92" rx="16" fill="#d6336c"/>
-<text x="1658.0" y="850.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="24" fill="#ffffff" opacity="0.85">2023</text>
-<text x="1658.0" y="888.0" text-anchor="middle" textLength="276" lengthAdjust="spacingAndGlyphs" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff">通义千问 Qwen</text>
-<line x1="1808" y1="856" x2="1836" y2="856" stroke="#d6336c" stroke-width="5"/>
-<rect x="1836" y="810" width="300" height="92" rx="16" fill="#d6336c"/>
-<text x="1986.0" y="850.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="24" fill="#ffffff" opacity="0.85">2025</text>
-<text x="1986.0" y="888.0" text-anchor="middle" textLength="276" lengthAdjust="spacingAndGlyphs" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff">DeepSeek</text>
-<line x1="2136" y1="856" x2="2164" y2="856" stroke="#d6336c" stroke-width="5"/>
-<rect x="2164" y="810" width="300" height="92" rx="16" fill="#d6336c"/>
-<text x="2314.0" y="850.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="24" fill="#ffffff" opacity="0.85">2026</text>
-<text x="2314.0" y="888.0" text-anchor="middle" textLength="276" lengthAdjust="spacingAndGlyphs" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff">Kimi K3.1 Pro</text>
-<line x1="2464" y1="856" x2="2492" y2="856" stroke="#d6336c" stroke-width="5"/>
-<rect x="2492" y="810" width="300" height="92" rx="16" fill="#d6336c"/>
-<text x="2642.0" y="850.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="24" fill="#ffffff" opacity="0.85">2026</text>
-<text x="2642.0" y="888.0" text-anchor="middle" textLength="276" lengthAdjust="spacingAndGlyphs" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff">Unlimited OCR 2</text>
-<text x="1180" y="1084" font-family="Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#7048e8">创作家族 · The Creative Family</text>
-<line x1="1040" y1="835" x2="1140" y2="835" stroke="#7048e8" stroke-width="4"/>
-<line x1="1140" y1="835" x2="1140" y2="1156" stroke="#7048e8" stroke-width="4"/>
-<line x1="1140" y1="1156" x2="1180" y2="1156" stroke="#7048e8" stroke-width="4"/>
-<rect x="1180" y="1110" width="300" height="92" rx="16" fill="#7048e8"/>
-<text x="1330.0" y="1150.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="24" fill="#ffffff" opacity="0.85">2014</text>
-<text x="1330.0" y="1188.0" text-anchor="middle" textLength="276" lengthAdjust="spacingAndGlyphs" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff">GAN</text>
-<line x1="1480" y1="1156" x2="1508" y2="1156" stroke="#7048e8" stroke-width="5"/>
-<rect x="1508" y="1110" width="300" height="92" rx="16" fill="#7048e8"/>
-<text x="1658.0" y="1150.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="24" fill="#ffffff" opacity="0.85">2021</text>
-<text x="1658.0" y="1188.0" text-anchor="middle" textLength="276" lengthAdjust="spacingAndGlyphs" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff">DALL·E · CLIP</text>
-<line x1="1808" y1="1156" x2="1836" y2="1156" stroke="#7048e8" stroke-width="5"/>
-<rect x="1836" y="1110" width="300" height="92" rx="16" fill="#7048e8"/>
-<text x="1986.0" y="1150.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="24" fill="#ffffff" opacity="0.85">2022</text>
-<text x="1986.0" y="1188.0" text-anchor="middle" textLength="276" lengthAdjust="spacingAndGlyphs" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff">Stable Diffusion</text>
-<line x1="2136" y1="1156" x2="2164" y2="1156" stroke="#7048e8" stroke-width="5"/>
-<rect x="2164" y="1110" width="300" height="92" rx="16" fill="#7048e8"/>
-<text x="2314.0" y="1150.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="24" fill="#ffffff" opacity="0.85">2024</text>
-<text x="2314.0" y="1188.0" text-anchor="middle" textLength="276" lengthAdjust="spacingAndGlyphs" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff">Sora</text>
-<text x="1180" y="1384" font-family="Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#0b7285">智能体与科学 · Agents &amp; Science</text>
-<line x1="1040" y1="835" x2="1140" y2="835" stroke="#0b7285" stroke-width="4"/>
-<line x1="1140" y1="835" x2="1140" y2="1456" stroke="#0b7285" stroke-width="4"/>
-<line x1="1140" y1="1456" x2="1180" y2="1456" stroke="#0b7285" stroke-width="4"/>
-<rect x="1180" y="1410" width="300" height="92" rx="16" fill="#0b7285"/>
-<text x="1330.0" y="1450.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="24" fill="#ffffff" opacity="0.85">2020</text>
-<text x="1330.0" y="1488.0" text-anchor="middle" textLength="276" lengthAdjust="spacingAndGlyphs" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff">AlphaFold 2</text>
-<line x1="1480" y1="1456" x2="1508" y2="1456" stroke="#0b7285" stroke-width="5"/>
-<rect x="1508" y="1410" width="300" height="92" rx="16" fill="#0b7285"/>
-<text x="1658.0" y="1450.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="24" fill="#ffffff" opacity="0.85">2021</text>
-<text x="1658.0" y="1488.0" text-anchor="middle" textLength="276" lengthAdjust="spacingAndGlyphs" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff">GitHub Copilot</text>
-<line x1="1808" y1="1456" x2="1836" y2="1456" stroke="#0b7285" stroke-width="5"/>
-<rect x="1836" y="1410" width="300" height="92" rx="16" fill="#0b7285"/>
-<text x="1986.0" y="1450.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="24" fill="#ffffff" opacity="0.85">2024</text>
-<text x="1986.0" y="1488.0" text-anchor="middle" textLength="276" lengthAdjust="spacingAndGlyphs" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff">诺贝尔奖 ×2</text>
-<line x1="2136" y1="1456" x2="2164" y2="1456" stroke="#0b7285" stroke-width="5"/>
-<rect x="2164" y="1410" width="300" height="92" rx="16" fill="#0b7285"/>
-<text x="2314.0" y="1450.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="24" fill="#ffffff" opacity="0.85">2025</text>
-<text x="2314.0" y="1488.0" text-anchor="middle" textLength="276" lengthAdjust="spacingAndGlyphs" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff">智能体之年</text>
-<line x1="2464" y1="1456" x2="2492" y2="1456" stroke="#0b7285" stroke-width="5"/>
-<rect x="2492" y="1410" width="300" height="92" rx="16" fill="#0b7285"/>
-<text x="2642.0" y="1450.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="24" fill="#ffffff" opacity="0.85">2026</text>
-<text x="2642.0" y="1488.0" text-anchor="middle" textLength="276" lengthAdjust="spacingAndGlyphs" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff">Muse 智能体</text>
-<text x="1460" y="1672" text-anchor="middle" font-family="Georgia, serif" font-size="29" font-style="italic" fill="#111111">Stay hungry. Stay foolish. — AI-means-love</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3200 2000" width="3200" height="2000" font-family="'Noto Sans CJK SC','Noto Sans CJK JP','DejaVu Sans',sans-serif">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#060A1C"/><stop offset="0.55" stop-color="#0A1230"/><stop offset="1" stop-color="#0D0A24"/>
+  </linearGradient>
+  <radialGradient id="coreGlow" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#FFF7ED" stop-opacity="0.95"/>
+    <stop offset="0.25" stop-color="#FDA4AF" stop-opacity="0.75"/>
+    <stop offset="0.55" stop-color="#F43F5E" stop-opacity="0.35"/>
+    <stop offset="1" stop-color="#F43F5E" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="coreBall" cx="0.38" cy="0.34" r="0.85">
+    <stop offset="0" stop-color="#FFF1F2"/><stop offset="0.35" stop-color="#FB7185"/>
+    <stop offset="0.75" stop-color="#E11D48"/><stop offset="1" stop-color="#881337"/>
+  </radialGradient>
+  <linearGradient id="titleGrad" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#F8FAFC"/><stop offset="0.5" stop-color="#FDE68A"/><stop offset="1" stop-color="#F8FAFC"/>
+  </linearGradient>
+  <linearGradient id="trunkGrad" x1="0" y1="1" x2="1" y2="0">
+    <stop offset="0" stop-color="#64748B"/><stop offset="1" stop-color="#E2E8F0"/>
+  </linearGradient>
+  <linearGradient id="trunkPill" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#334155"/><stop offset="1" stop-color="#1E293B"/>
+  </linearGradient>
+  <linearGradient id="pill-gpt" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#FF7A18"/><stop offset="1" stop-color="#FFB347"/>
+  </linearGradient>
+  <linearGradient id="branch-gpt" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#FF8A1E" stop-opacity="0.9"/><stop offset="1" stop-color="#FFB347" stop-opacity="0.55"/>
+  </linearGradient>
+  <linearGradient id="pill-open" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#16A34A"/><stop offset="1" stop-color="#4ADE80"/>
+  </linearGradient>
+  <linearGradient id="branch-open" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#22C55E" stop-opacity="0.9"/><stop offset="1" stop-color="#4ADE80" stop-opacity="0.55"/>
+  </linearGradient>
+  <linearGradient id="pill-china" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#E11D63"/><stop offset="1" stop-color="#FB7185"/>
+  </linearGradient>
+  <linearGradient id="branch-china" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#F43F5E" stop-opacity="0.9"/><stop offset="1" stop-color="#FB7185" stop-opacity="0.55"/>
+  </linearGradient>
+  <linearGradient id="pill-creative" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#7C3AED"/><stop offset="1" stop-color="#C084FC"/>
+  </linearGradient>
+  <linearGradient id="branch-creative" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#8B5CF6" stop-opacity="0.9"/><stop offset="1" stop-color="#C084FC" stop-opacity="0.55"/>
+  </linearGradient>
+  <linearGradient id="pill-agents" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0891B2"/><stop offset="1" stop-color="#22D3EE"/>
+  </linearGradient>
+  <linearGradient id="branch-agents" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#06B6D4" stop-opacity="0.9"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0.55"/>
+  </linearGradient>
+  <filter id="softglow" x="-40%" y="-60%" width="180%" height="220%">
+    <feGaussianBlur stdDeviation="10" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="blur60" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="60"/></filter>
+  <filter id="blur30" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="30"/></filter>
+</defs>
+<rect width="3200" height="2000" fill="url(#bg)"/>
+<ellipse cx="2250" cy="370" rx="1050" ry="150" fill="#FF8A1E" opacity="0.10" filter="url(#blur60)"/>
+<ellipse cx="2250" cy="645" rx="1050" ry="150" fill="#22C55E" opacity="0.10" filter="url(#blur60)"/>
+<ellipse cx="2250" cy="920" rx="1050" ry="150" fill="#F43F5E" opacity="0.10" filter="url(#blur60)"/>
+<ellipse cx="2250" cy="1195" rx="1050" ry="150" fill="#8B5CF6" opacity="0.10" filter="url(#blur60)"/>
+<ellipse cx="2250" cy="1470" rx="1050" ry="150" fill="#06B6D4" opacity="0.10" filter="url(#blur60)"/>
+<ellipse cx="1140" cy="940" rx="620" ry="520" fill="#F43F5E" opacity="0.12" filter="url(#blur60)"/>
+<ellipse cx="350" cy="1300" rx="520" ry="640" fill="#38BDF8" opacity="0.06" filter="url(#blur60)"/>
+<circle cx="2046" cy="50" r="2.2" fill="#E2E8F0" opacity="0.30"/>
+<circle cx="447" cy="205" r="1.2" fill="#E2E8F0" opacity="0.50"/>
+<circle cx="102" cy="187" r="1.6" fill="#E2E8F0" opacity="0.45"/>
+<circle cx="85" cy="398" r="3.0" fill="#E2E8F0" opacity="0.28"/>
+<circle cx="1886" cy="1619" r="1.2" fill="#E2E8F0" opacity="0.61"/>
+<circle cx="511" cy="845" r="2.2" fill="#E2E8F0" opacity="0.24"/>
+<circle cx="3063" cy="673" r="1.2" fill="#E2E8F0" opacity="0.38"/>
+<circle cx="1149" cy="688" r="2.2" fill="#E2E8F0" opacity="0.63"/>
+<circle cx="2335" cy="1072" r="3.0" fill="#E2E8F0" opacity="0.20"/>
+<circle cx="938" cy="1257" r="2.2" fill="#E2E8F0" opacity="0.50"/>
+<circle cx="2255" cy="92" r="1.6" fill="#E2E8F0" opacity="0.61"/>
+<circle cx="3153" cy="1711" r="1.2" fill="#E2E8F0" opacity="0.38"/>
+<circle cx="1451" cy="1668" r="1.6" fill="#E2E8F0" opacity="0.37"/>
+<circle cx="670" cy="534" r="1.2" fill="#E2E8F0" opacity="0.52"/>
+<circle cx="548" cy="1458" r="1.6" fill="#E2E8F0" opacity="0.43"/>
+<circle cx="864" cy="1851" r="1.6" fill="#E2E8F0" opacity="0.56"/>
+<circle cx="2697" cy="1552" r="1.6" fill="#E2E8F0" opacity="0.64"/>
+<circle cx="2576" cy="802" r="1.2" fill="#E2E8F0" opacity="0.28"/>
+<circle cx="3017" cy="1753" r="2.2" fill="#E2E8F0" opacity="0.28"/>
+<circle cx="1598" cy="1769" r="3.0" fill="#E2E8F0" opacity="0.24"/>
+<circle cx="447" cy="1490" r="2.2" fill="#E2E8F0" opacity="0.60"/>
+<circle cx="1371" cy="1167" r="2.2" fill="#E2E8F0" opacity="0.28"/>
+<circle cx="3192" cy="1019" r="1.2" fill="#E2E8F0" opacity="0.60"/>
+<circle cx="2756" cy="306" r="1.6" fill="#E2E8F0" opacity="0.63"/>
+<circle cx="1351" cy="127" r="3.0" fill="#E2E8F0" opacity="0.51"/>
+<circle cx="1498" cy="503" r="1.2" fill="#E2E8F0" opacity="0.56"/>
+<circle cx="367" cy="1770" r="2.2" fill="#E2E8F0" opacity="0.61"/>
+<circle cx="1089" cy="587" r="1.6" fill="#E2E8F0" opacity="0.42"/>
+<circle cx="3052" cy="1752" r="2.2" fill="#E2E8F0" opacity="0.73"/>
+<circle cx="2438" cy="1015" r="1.2" fill="#E2E8F0" opacity="0.67"/>
+<circle cx="955" cy="1278" r="1.6" fill="#E2E8F0" opacity="0.24"/>
+<circle cx="2440" cy="1079" r="1.2" fill="#E2E8F0" opacity="0.51"/>
+<circle cx="1564" cy="224" r="2.2" fill="#E2E8F0" opacity="0.68"/>
+<circle cx="2661" cy="615" r="1.2" fill="#E2E8F0" opacity="0.29"/>
+<circle cx="1816" cy="158" r="3.0" fill="#E2E8F0" opacity="0.64"/>
+<circle cx="3130" cy="1065" r="1.6" fill="#E2E8F0" opacity="0.23"/>
+<circle cx="1521" cy="1100" r="2.2" fill="#E2E8F0" opacity="0.47"/>
+<circle cx="1941" cy="1929" r="1.6" fill="#E2E8F0" opacity="0.58"/>
+<circle cx="1277" cy="1343" r="2.2" fill="#E2E8F0" opacity="0.41"/>
+<circle cx="1656" cy="242" r="1.6" fill="#E2E8F0" opacity="0.19"/>
+<circle cx="67" cy="1108" r="1.6" fill="#E2E8F0" opacity="0.15"/>
+<circle cx="2265" cy="118" r="1.2" fill="#E2E8F0" opacity="0.69"/>
+<circle cx="2751" cy="142" r="1.6" fill="#E2E8F0" opacity="0.32"/>
+<circle cx="1553" cy="1078" r="3.0" fill="#E2E8F0" opacity="0.30"/>
+<circle cx="1514" cy="814" r="1.2" fill="#E2E8F0" opacity="0.21"/>
+<circle cx="1379" cy="847" r="3.0" fill="#E2E8F0" opacity="0.67"/>
+<circle cx="173" cy="1307" r="1.2" fill="#E2E8F0" opacity="0.19"/>
+<circle cx="2330" cy="1601" r="1.2" fill="#E2E8F0" opacity="0.30"/>
+<circle cx="609" cy="897" r="3.0" fill="#E2E8F0" opacity="0.26"/>
+<circle cx="1480" cy="1749" r="1.2" fill="#E2E8F0" opacity="0.42"/>
+<circle cx="2756" cy="1101" r="1.2" fill="#E2E8F0" opacity="0.54"/>
+<circle cx="1730" cy="30" r="1.2" fill="#E2E8F0" opacity="0.71"/>
+<circle cx="2716" cy="333" r="3.0" fill="#E2E8F0" opacity="0.44"/>
+<circle cx="2767" cy="1805" r="1.6" fill="#E2E8F0" opacity="0.38"/>
+<circle cx="3153" cy="530" r="3.0" fill="#E2E8F0" opacity="0.32"/>
+<circle cx="2229" cy="1461" r="3.0" fill="#E2E8F0" opacity="0.24"/>
+<circle cx="949" cy="1937" r="1.2" fill="#E2E8F0" opacity="0.60"/>
+<circle cx="183" cy="1168" r="1.6" fill="#E2E8F0" opacity="0.18"/>
+<circle cx="1625" cy="1703" r="1.2" fill="#E2E8F0" opacity="0.51"/>
+<circle cx="2161" cy="470" r="1.2" fill="#E2E8F0" opacity="0.71"/>
+<circle cx="1823" cy="1158" r="1.2" fill="#E2E8F0" opacity="0.52"/>
+<circle cx="1342" cy="1167" r="2.2" fill="#E2E8F0" opacity="0.71"/>
+<circle cx="654" cy="1432" r="1.6" fill="#E2E8F0" opacity="0.31"/>
+<circle cx="419" cy="1291" r="3.0" fill="#E2E8F0" opacity="0.34"/>
+<circle cx="2406" cy="145" r="3.0" fill="#E2E8F0" opacity="0.52"/>
+<circle cx="1802" cy="200" r="1.6" fill="#E2E8F0" opacity="0.45"/>
+<circle cx="424" cy="698" r="1.2" fill="#E2E8F0" opacity="0.68"/>
+<circle cx="1182" cy="315" r="2.2" fill="#E2E8F0" opacity="0.52"/>
+<circle cx="3159" cy="1308" r="1.2" fill="#E2E8F0" opacity="0.55"/>
+<circle cx="1775" cy="1864" r="1.2" fill="#E2E8F0" opacity="0.71"/>
+<circle cx="430" cy="231" r="1.2" fill="#E2E8F0" opacity="0.60"/>
+<circle cx="497" cy="564" r="1.6" fill="#E2E8F0" opacity="0.58"/>
+<circle cx="652" cy="1268" r="2.2" fill="#E2E8F0" opacity="0.45"/>
+<circle cx="804" cy="1816" r="1.2" fill="#E2E8F0" opacity="0.21"/>
+<circle cx="1355" cy="553" r="1.2" fill="#E2E8F0" opacity="0.35"/>
+<circle cx="419" cy="1960" r="1.6" fill="#E2E8F0" opacity="0.59"/>
+<circle cx="1765" cy="855" r="1.2" fill="#E2E8F0" opacity="0.22"/>
+<circle cx="3024" cy="1382" r="1.6" fill="#E2E8F0" opacity="0.48"/>
+<circle cx="2671" cy="1165" r="1.6" fill="#E2E8F0" opacity="0.41"/>
+<circle cx="134" cy="729" r="1.2" fill="#E2E8F0" opacity="0.69"/>
+<circle cx="672" cy="499" r="1.2" fill="#E2E8F0" opacity="0.36"/>
+<circle cx="1792" cy="1749" r="1.6" fill="#E2E8F0" opacity="0.71"/>
+<circle cx="758" cy="325" r="1.6" fill="#E2E8F0" opacity="0.68"/>
+<circle cx="79" cy="1473" r="2.2" fill="#E2E8F0" opacity="0.62"/>
+<circle cx="1317" cy="1340" r="1.6" fill="#E2E8F0" opacity="0.31"/>
+<circle cx="2520" cy="216" r="1.2" fill="#E2E8F0" opacity="0.67"/>
+<circle cx="712" cy="1633" r="3.0" fill="#E2E8F0" opacity="0.36"/>
+<circle cx="2626" cy="1743" r="1.6" fill="#E2E8F0" opacity="0.16"/>
+<circle cx="618" cy="657" r="1.2" fill="#E2E8F0" opacity="0.73"/>
+<circle cx="893" cy="1283" r="3.0" fill="#E2E8F0" opacity="0.56"/>
+<circle cx="2700" cy="662" r="1.2" fill="#E2E8F0" opacity="0.22"/>
+<circle cx="3105" cy="357" r="2.2" fill="#E2E8F0" opacity="0.17"/>
+<circle cx="1909" cy="691" r="2.2" fill="#E2E8F0" opacity="0.41"/>
+<circle cx="3150" cy="231" r="1.6" fill="#E2E8F0" opacity="0.30"/>
+<circle cx="2268" cy="3" r="1.6" fill="#E2E8F0" opacity="0.37"/>
+<circle cx="224" cy="1328" r="2.2" fill="#E2E8F0" opacity="0.52"/>
+<circle cx="2123" cy="249" r="2.2" fill="#E2E8F0" opacity="0.45"/>
+<circle cx="2134" cy="652" r="2.2" fill="#E2E8F0" opacity="0.48"/>
+<circle cx="614" cy="1330" r="3.0" fill="#E2E8F0" opacity="0.56"/>
+<circle cx="2889" cy="1231" r="2.2" fill="#E2E8F0" opacity="0.39"/>
+<circle cx="2668" cy="608" r="1.6" fill="#E2E8F0" opacity="0.41"/>
+<circle cx="1856" cy="1309" r="3.0" fill="#E2E8F0" opacity="0.42"/>
+<circle cx="2162" cy="1022" r="1.6" fill="#E2E8F0" opacity="0.55"/>
+<circle cx="908" cy="1328" r="2.2" fill="#E2E8F0" opacity="0.21"/>
+<circle cx="3046" cy="470" r="2.2" fill="#E2E8F0" opacity="0.28"/>
+<circle cx="637" cy="49" r="1.6" fill="#E2E8F0" opacity="0.74"/>
+<circle cx="1956" cy="1537" r="3.0" fill="#E2E8F0" opacity="0.40"/>
+<circle cx="2015" cy="389" r="3.0" fill="#E2E8F0" opacity="0.45"/>
+<circle cx="781" cy="1312" r="1.2" fill="#E2E8F0" opacity="0.69"/>
+<circle cx="2753" cy="1771" r="3.0" fill="#E2E8F0" opacity="0.28"/>
+<circle cx="2573" cy="1392" r="3.0" fill="#E2E8F0" opacity="0.18"/>
+<circle cx="797" cy="1697" r="3.0" fill="#E2E8F0" opacity="0.23"/>
+<circle cx="1487" cy="1062" r="2.2" fill="#E2E8F0" opacity="0.72"/>
+<circle cx="2853" cy="1225" r="3.0" fill="#E2E8F0" opacity="0.65"/>
+<circle cx="1753" cy="1794" r="3.0" fill="#E2E8F0" opacity="0.42"/>
+<circle cx="2406" cy="1680" r="2.2" fill="#E2E8F0" opacity="0.61"/>
+<circle cx="1668" cy="1253" r="2.2" fill="#E2E8F0" opacity="0.41"/>
+<circle cx="2283" cy="469" r="2.2" fill="#E2E8F0" opacity="0.34"/>
+<circle cx="1728" cy="277" r="1.6" fill="#E2E8F0" opacity="0.38"/>
+<circle cx="489" cy="428" r="3.0" fill="#E2E8F0" opacity="0.39"/>
+<circle cx="1736" cy="832" r="1.6" fill="#E2E8F0" opacity="0.65"/>
+<circle cx="1246" cy="1540" r="1.2" fill="#E2E8F0" opacity="0.66"/>
+<circle cx="2450" cy="761" r="1.2" fill="#E2E8F0" opacity="0.72"/>
+<circle cx="956" cy="780" r="3.0" fill="#E2E8F0" opacity="0.47"/>
+<circle cx="2351" cy="1600" r="1.6" fill="#E2E8F0" opacity="0.44"/>
+<circle cx="873" cy="971" r="3.0" fill="#E2E8F0" opacity="0.35"/>
+<circle cx="2173" cy="809" r="1.6" fill="#E2E8F0" opacity="0.65"/>
+<circle cx="2943" cy="1961" r="1.2" fill="#E2E8F0" opacity="0.69"/>
+<circle cx="1894" cy="1326" r="1.2" fill="#E2E8F0" opacity="0.54"/>
+<circle cx="434" cy="923" r="1.2" fill="#E2E8F0" opacity="0.31"/>
+<circle cx="1048" cy="909" r="2.2" fill="#E2E8F0" opacity="0.61"/>
+<circle cx="1213" cy="1504" r="3.0" fill="#E2E8F0" opacity="0.30"/>
+<circle cx="262" cy="39" r="1.2" fill="#E2E8F0" opacity="0.75"/>
+<circle cx="1120" cy="1300" r="1.2" fill="#E2E8F0" opacity="0.60"/>
+<circle cx="3039" cy="399" r="1.2" fill="#E2E8F0" opacity="0.52"/>
+<circle cx="763" cy="947" r="1.2" fill="#E2E8F0" opacity="0.49"/>
+<circle cx="697" cy="1399" r="2.2" fill="#E2E8F0" opacity="0.25"/>
+<circle cx="1943" cy="1496" r="1.2" fill="#E2E8F0" opacity="0.62"/>
+<circle cx="524" cy="622" r="1.2" fill="#E2E8F0" opacity="0.71"/>
+<circle cx="1843" cy="1816" r="3.0" fill="#E2E8F0" opacity="0.39"/>
+<circle cx="2288" cy="152" r="1.6" fill="#E2E8F0" opacity="0.21"/>
+<circle cx="2472" cy="1701" r="1.2" fill="#E2E8F0" opacity="0.63"/>
+<circle cx="1811" cy="82" r="3.0" fill="#E2E8F0" opacity="0.55"/>
+<circle cx="221" cy="1295" r="1.2" fill="#E2E8F0" opacity="0.66"/>
+<circle cx="2631" cy="211" r="2.2" fill="#E2E8F0" opacity="0.53"/>
+<circle cx="2652" cy="1415" r="3.0" fill="#E2E8F0" opacity="0.26"/>
+<circle cx="1670" cy="1301" r="3.0" fill="#E2E8F0" opacity="0.43"/>
+<circle cx="2642" cy="1185" r="2.2" fill="#E2E8F0" opacity="0.66"/>
+<circle cx="2658" cy="173" r="3.0" fill="#E2E8F0" opacity="0.30"/>
+<circle cx="1487" cy="1221" r="3.0" fill="#E2E8F0" opacity="0.35"/>
+<circle cx="1582" cy="650" r="3.0" fill="#E2E8F0" opacity="0.28"/>
+<circle cx="2553" cy="681" r="2.2" fill="#E2E8F0" opacity="0.48"/>
+<circle cx="1653" cy="382" r="1.6" fill="#E2E8F0" opacity="0.58"/>
+<circle cx="1563" cy="1516" r="3.0" fill="#E2E8F0" opacity="0.54"/>
+<circle cx="1571" cy="1586" r="1.2" fill="#E2E8F0" opacity="0.33"/>
+<circle cx="1294" cy="487" r="2.2" fill="#E2E8F0" opacity="0.43"/>
+<circle cx="1699" cy="851" r="2.2" fill="#E2E8F0" opacity="0.36"/>
+<circle cx="1452" cy="613" r="1.6" fill="#E2E8F0" opacity="0.22"/>
+<circle cx="616" cy="239" r="1.6" fill="#E2E8F0" opacity="0.26"/>
+<circle cx="2364" cy="553" r="2.2" fill="#E2E8F0" opacity="0.74"/>
+<circle cx="2664" cy="592" r="2.2" fill="#E2E8F0" opacity="0.26"/>
+<circle cx="45" cy="1068" r="2.2" fill="#E2E8F0" opacity="0.18"/>
+<circle cx="174" cy="584" r="1.6" fill="#E2E8F0" opacity="0.53"/>
+<circle cx="2409" cy="205" r="1.2" fill="#E2E8F0" opacity="0.49"/>
+<circle cx="1502" cy="881" r="1.6" fill="#E2E8F0" opacity="0.73"/>
+<circle cx="808" cy="1723" r="1.2" fill="#E2E8F0" opacity="0.64"/>
+<circle cx="1282" cy="148" r="1.2" fill="#E2E8F0" opacity="0.24"/>
+<circle cx="2596" cy="1898" r="1.2" fill="#E2E8F0" opacity="0.75"/>
+<circle cx="379" cy="1529" r="1.6" fill="#E2E8F0" opacity="0.62"/>
+<circle cx="1217" cy="1817" r="2.2" fill="#E2E8F0" opacity="0.67"/>
+<circle cx="3168" cy="611" r="1.2" fill="#E2E8F0" opacity="0.52"/>
+<circle cx="2368" cy="1895" r="1.6" fill="#E2E8F0" opacity="0.53"/>
+<circle cx="847" cy="162" r="1.6" fill="#E2E8F0" opacity="0.25"/>
+<circle cx="240" cy="5" r="3.0" fill="#E2E8F0" opacity="0.56"/>
+<circle cx="1504" cy="65" r="2.2" fill="#E2E8F0" opacity="0.57"/>
+<circle cx="2250" cy="908" r="1.6" fill="#E2E8F0" opacity="0.70"/>
+<circle cx="2521" cy="1250" r="1.6" fill="#E2E8F0" opacity="0.41"/>
+<circle cx="1743" cy="1295" r="2.2" fill="#E2E8F0" opacity="0.65"/>
+<circle cx="229" cy="332" r="2.2" fill="#E2E8F0" opacity="0.51"/>
+<circle cx="2638" cy="1842" r="3.0" fill="#E2E8F0" opacity="0.22"/>
+<circle cx="2204" cy="1399" r="2.2" fill="#E2E8F0" opacity="0.45"/>
+<circle cx="1580" cy="161" r="1.2" fill="#E2E8F0" opacity="0.68"/>
+<circle cx="2351" cy="1207" r="1.2" fill="#E2E8F0" opacity="0.20"/>
+<circle cx="3078" cy="1672" r="1.2" fill="#E2E8F0" opacity="0.75"/>
+<circle cx="2151" cy="539" r="1.2" fill="#E2E8F0" opacity="0.61"/>
+<circle cx="561" cy="1038" r="3.0" fill="#E2E8F0" opacity="0.70"/>
+<circle cx="581" cy="1171" r="3.0" fill="#E2E8F0" opacity="0.73"/>
+<circle cx="1504" cy="817" r="2.2" fill="#E2E8F0" opacity="0.55"/>
+<circle cx="2745" cy="660" r="3.0" fill="#E2E8F0" opacity="0.32"/>
+<circle cx="3025" cy="1627" r="1.2" fill="#E2E8F0" opacity="0.42"/>
+<circle cx="1006" cy="647" r="3.0" fill="#E2E8F0" opacity="0.67"/>
+<circle cx="2640" cy="2" r="3.0" fill="#E2E8F0" opacity="0.40"/>
+<circle cx="600" cy="724" r="3.0" fill="#E2E8F0" opacity="0.53"/>
+<circle cx="2432" cy="407" r="1.6" fill="#E2E8F0" opacity="0.71"/>
+<circle cx="1402" cy="1397" r="1.2" fill="#E2E8F0" opacity="0.17"/>
+<circle cx="2016" cy="1599" r="1.6" fill="#E2E8F0" opacity="0.34"/>
+<circle cx="44" cy="816" r="1.6" fill="#E2E8F0" opacity="0.75"/>
+<circle cx="2921" cy="923" r="1.2" fill="#E2E8F0" opacity="0.54"/>
+<circle cx="493" cy="1865" r="2.2" fill="#E2E8F0" opacity="0.46"/>
+<circle cx="875" cy="1669" r="3.0" fill="#E2E8F0" opacity="0.30"/>
+<circle cx="1764" cy="767" r="1.6" fill="#E2E8F0" opacity="0.67"/>
+<circle cx="884" cy="1580" r="3.0" fill="#E2E8F0" opacity="0.35"/>
+<circle cx="2521" cy="534" r="1.2" fill="#E2E8F0" opacity="0.32"/>
+<circle cx="955" cy="1174" r="3.0" fill="#E2E8F0" opacity="0.67"/>
+<circle cx="1429" cy="969" r="2.2" fill="#E2E8F0" opacity="0.48"/>
+<circle cx="1739" cy="911" r="2.2" fill="#E2E8F0" opacity="0.67"/>
+<circle cx="3138" cy="478" r="3.0" fill="#E2E8F0" opacity="0.29"/>
+<circle cx="2482" cy="87" r="3.0" fill="#E2E8F0" opacity="0.57"/>
+<circle cx="2597" cy="772" r="1.6" fill="#E2E8F0" opacity="0.45"/>
+<circle cx="118" cy="1005" r="2.2" fill="#E2E8F0" opacity="0.67"/>
+<circle cx="2797" cy="881" r="3.0" fill="#E2E8F0" opacity="0.16"/>
+<circle cx="461" cy="1742" r="1.6" fill="#E2E8F0" opacity="0.19"/>
+<circle cx="2501" cy="530" r="3.0" fill="#E2E8F0" opacity="0.54"/>
+<circle cx="2726" cy="1705" r="3.0" fill="#E2E8F0" opacity="0.72"/>
+<circle cx="2006" cy="1775" r="3.0" fill="#E2E8F0" opacity="0.67"/>
+<circle cx="115" cy="137" r="2.2" fill="#E2E8F0" opacity="0.75"/>
+<circle cx="2390" cy="868" r="1.2" fill="#E2E8F0" opacity="0.61"/>
+<circle cx="2252" cy="201" r="1.6" fill="#E2E8F0" opacity="0.57"/>
+<circle cx="2891" cy="92" r="1.2" fill="#E2E8F0" opacity="0.33"/>
+<circle cx="1199" cy="291" r="3.0" fill="#E2E8F0" opacity="0.49"/>
+<circle cx="1140" cy="940" r="300" fill="none" stroke="#F8FAFC" stroke-opacity="0.2" stroke-width="1.5" stroke-dasharray="3 9"/>
+<circle cx="1140" cy="940" r="460" fill="none" stroke="#F8FAFC" stroke-opacity="0.13" stroke-width="1.5" stroke-dasharray="3 9"/>
+<circle cx="1140" cy="940" r="640" fill="none" stroke="#F8FAFC" stroke-opacity="0.08" stroke-width="1.5" stroke-dasharray="3 9"/>
+<text x="1600.0" y="128" text-anchor="middle" font-size="104" font-weight="bold" letter-spacing="10" fill="url(#titleGrad)">THE AI FAMILY TREE · AI 族谱</text>
+<text x="1600.0" y="196" text-anchor="middle" font-size="40" fill="#CBD5E1" fill-opacity="0.9">One trunk, five families — every model has ancestors.　一棵主干，五个家族——每个模型都有祖先。</text>
+<line x1="1080.0" y1="228" x2="2120.0" y2="228" stroke="#F59E0B" stroke-opacity="0.65" stroke-width="2"/>
+<path d="M 205 1745 C 224 1712, 278 1614, 320 1550 C 362 1486, 406 1420, 455 1360 C 504 1300, 559 1241, 615 1190 C 671 1139, 733 1092, 790 1055 C 847 1018, 897 984, 955 965 C 1013 946, 1109 944, 1140 940" fill="none" stroke="url(#trunkGrad)" stroke-width="7" stroke-linecap="round" opacity="0.9"/>
+<path d="M 205 1745 C 224 1712, 278 1614, 320 1550 C 362 1486, 406 1420, 455 1360 C 504 1300, 559 1241, 615 1190 C 671 1139, 733 1092, 790 1055 C 847 1018, 897 984, 955 965 C 1013 946, 1109 944, 1140 940" fill="none" stroke="#E2E8F0" stroke-width="16" stroke-linecap="round" opacity="0.10" filter="url(#blur30)"/>
+<circle cx="205" cy="1745" r="13" fill="#F1F5F9" filter="url(#softglow)"/>
+
+  <g>
+    <rect x="85" y="1579" width="330" height="122" rx="61" fill="url(#trunkPill)" filter="url(#softglow)"/>
+    <rect x="85" y="1579" width="330" height="122" rx="61" fill="none" stroke="#94A3B8" stroke-opacity="0.55" stroke-width="2"/>
+    <text x="250" y="1614" text-anchor="middle" font-size="28" fill="#FFFFFF" fill-opacity="0.8" letter-spacing="3">1950</text>
+    <text x="250" y="1658" text-anchor="middle" font-size="42" font-weight="bold" fill="#FFFFFF">图灵测试</text>
+    <text x="250" y="1690" text-anchor="middle" font-size="26" fill="#CBD5E1" fill-opacity="0.85">Turing Test</text>
+  </g>
+<circle cx="320" cy="1550" r="13" fill="#F1F5F9" filter="url(#softglow)"/>
+
+  <g>
+    <rect x="210" y="1389" width="330" height="122" rx="61" fill="url(#trunkPill)" filter="url(#softglow)"/>
+    <rect x="210" y="1389" width="330" height="122" rx="61" fill="none" stroke="#94A3B8" stroke-opacity="0.55" stroke-width="2"/>
+    <text x="375" y="1424" text-anchor="middle" font-size="28" fill="#FFFFFF" fill-opacity="0.8" letter-spacing="3">1957</text>
+    <text x="375" y="1468" text-anchor="middle" font-size="42" font-weight="bold" fill="#FFFFFF">感知机</text>
+    <text x="375" y="1500" text-anchor="middle" font-size="26" fill="#CBD5E1" fill-opacity="0.85">Perceptron</text>
+  </g>
+<circle cx="455" cy="1360" r="13" fill="#F1F5F9" filter="url(#softglow)"/>
+
+  <g>
+    <rect x="340" y="1199" width="330" height="122" rx="61" fill="url(#trunkPill)" filter="url(#softglow)"/>
+    <rect x="340" y="1199" width="330" height="122" rx="61" fill="none" stroke="#94A3B8" stroke-opacity="0.55" stroke-width="2"/>
+    <text x="505" y="1234" text-anchor="middle" font-size="28" fill="#FFFFFF" fill-opacity="0.8" letter-spacing="3">1986</text>
+    <text x="505" y="1278" text-anchor="middle" font-size="42" font-weight="bold" fill="#FFFFFF">反向传播</text>
+    <text x="505" y="1310" text-anchor="middle" font-size="26" fill="#CBD5E1" fill-opacity="0.85">Backprop</text>
+  </g>
+<circle cx="615" cy="1190" r="13" fill="#F1F5F9" filter="url(#softglow)"/>
+
+  <g>
+    <rect x="500" y="1029" width="330" height="122" rx="61" fill="url(#trunkPill)" filter="url(#softglow)"/>
+    <rect x="500" y="1029" width="330" height="122" rx="61" fill="none" stroke="#94A3B8" stroke-opacity="0.55" stroke-width="2"/>
+    <text x="665" y="1064" text-anchor="middle" font-size="28" fill="#FFFFFF" fill-opacity="0.8" letter-spacing="3">2006</text>
+    <text x="665" y="1108" text-anchor="middle" font-size="42" font-weight="bold" fill="#FFFFFF">深度学习复兴</text>
+    <text x="665" y="1140" text-anchor="middle" font-size="26" fill="#CBD5E1" fill-opacity="0.85">Deep Learning Revival</text>
+  </g>
+<circle cx="790" cy="1055" r="13" fill="#F1F5F9" filter="url(#softglow)"/>
+
+  <g>
+    <rect x="575" y="899" width="330" height="122" rx="61" fill="url(#trunkPill)" filter="url(#softglow)"/>
+    <rect x="575" y="899" width="330" height="122" rx="61" fill="none" stroke="#94A3B8" stroke-opacity="0.55" stroke-width="2"/>
+    <text x="740" y="934" text-anchor="middle" font-size="28" fill="#FFFFFF" fill-opacity="0.8" letter-spacing="3">2012</text>
+    <text x="740" y="978" text-anchor="middle" font-size="42" font-weight="bold" fill="#FFFFFF">AlexNet</text>
+    <text x="740" y="1010" text-anchor="middle" font-size="26" fill="#CBD5E1" fill-opacity="0.85">ImageNet Champion</text>
+  </g>
+<circle cx="955" cy="965" r="13" fill="#F1F5F9" filter="url(#softglow)"/>
+
+  <g>
+    <rect x="665" y="751" width="330" height="122" rx="61" fill="url(#trunkPill)" filter="url(#softglow)"/>
+    <rect x="665" y="751" width="330" height="122" rx="61" fill="none" stroke="#94A3B8" stroke-opacity="0.55" stroke-width="2"/>
+    <text x="830" y="786" text-anchor="middle" font-size="28" fill="#FFFFFF" fill-opacity="0.8" letter-spacing="3">2016</text>
+    <text x="830" y="830" text-anchor="middle" font-size="42" font-weight="bold" fill="#FFFFFF">AlphaGo</text>
+    <text x="830" y="862" text-anchor="middle" font-size="26" fill="#CBD5E1" fill-opacity="0.85">Beats Lee Sedol 4:1</text>
+  </g>
+<text x="130" y="330" font-size="46" font-weight="bold" fill="#E2E8F0">主干 <tspan font-size="30" fill-opacity="0.7" letter-spacing="2">THE TRUNK</tspan></text>
+<text x="130" y="382" font-size="32" fill="#94A3B8">七十年的老想法，汇成一条河</text>
+<path d="M 1140 940 C 1167 892, 1243 750, 1300 655 C 1357 560, 1399 418, 1480 370 C 1561 322, 1685 370, 1788 370 C 1891 370, 1993 370, 2096 370 C 2199 370, 2301 370, 2404 370 C 2507 370, 2609 370, 2712 370 C 2815 370, 2969 370, 3020 370" fill="none" stroke="url(#branch-gpt)" stroke-width="6" stroke-linecap="round"/>
+<path d="M 1140 940 C 1167 892, 1243 750, 1300 655 C 1357 560, 1399 418, 1480 370 C 1561 322, 1685 370, 1788 370 C 1891 370, 1993 370, 2096 370 C 2199 370, 2301 370, 2404 370 C 2507 370, 2609 370, 2712 370 C 2815 370, 2969 370, 3020 370" fill="none" stroke="#FF8A1E" stroke-width="18" stroke-linecap="round" opacity="0.12" filter="url(#blur30)"/>
+<text x="1339" y="278" font-size="46" font-weight="bold" fill="#FFB347">GPT 家族 <tspan font-size="30" fill-opacity="0.75" letter-spacing="2">THE GPT FAMILY</tspan></text>
+<circle cx="1480" cy="370" r="10" fill="#FFFFFF" opacity="0.9"/>
+
+  <g>
+    <rect x="1339" y="316" width="282.0" height="108" rx="54" fill="url(#pill-gpt)" filter="url(#softglow)"/>
+    <rect x="1339" y="316" width="282.0" height="108" rx="54" fill="none" stroke="#FF8A1E" stroke-opacity="0.55" stroke-width="2"/>
+    <text x="1480" y="358" text-anchor="middle" font-size="30" fill="#FFFFFF" fill-opacity="0.82" letter-spacing="3">2018</text>
+    <text x="1480" y="406" text-anchor="middle" font-size="42" font-weight="bold" fill="#FFFFFF">GPT-1</text>
+  </g>
+<circle cx="1788" cy="370" r="10" fill="#FFFFFF" opacity="0.9"/>
+
+  <g>
+    <rect x="1647" y="316" width="282.0" height="108" rx="54" fill="url(#pill-gpt)" filter="url(#softglow)"/>
+    <rect x="1647" y="316" width="282.0" height="108" rx="54" fill="none" stroke="#FF8A1E" stroke-opacity="0.55" stroke-width="2"/>
+    <text x="1788" y="358" text-anchor="middle" font-size="30" fill="#FFFFFF" fill-opacity="0.82" letter-spacing="3">2020</text>
+    <text x="1788" y="406" text-anchor="middle" font-size="42" font-weight="bold" fill="#FFFFFF">GPT-3</text>
+  </g>
+<circle cx="2096" cy="370" r="10" fill="#FFFFFF" opacity="0.9"/>
+
+  <g>
+    <rect x="1955" y="316" width="282.0" height="108" rx="54" fill="url(#pill-gpt)" filter="url(#softglow)"/>
+    <rect x="1955" y="316" width="282.0" height="108" rx="54" fill="none" stroke="#FF8A1E" stroke-opacity="0.55" stroke-width="2"/>
+    <text x="2096" y="358" text-anchor="middle" font-size="30" fill="#FFFFFF" fill-opacity="0.82" letter-spacing="3">2022</text>
+    <text x="2096" y="406" text-anchor="middle" font-size="42" font-weight="bold" fill="#FFFFFF">ChatGPT</text>
+  </g>
+<circle cx="2404" cy="370" r="10" fill="#FFFFFF" opacity="0.9"/>
+
+  <g>
+    <rect x="2263" y="316" width="282.0" height="108" rx="54" fill="url(#pill-gpt)" filter="url(#softglow)"/>
+    <rect x="2263" y="316" width="282.0" height="108" rx="54" fill="none" stroke="#FF8A1E" stroke-opacity="0.55" stroke-width="2"/>
+    <text x="2404" y="358" text-anchor="middle" font-size="30" fill="#FFFFFF" fill-opacity="0.82" letter-spacing="3">2023</text>
+    <text x="2404" y="406" text-anchor="middle" font-size="42" font-weight="bold" fill="#FFFFFF">GPT-4</text>
+  </g>
+<circle cx="2712" cy="370" r="10" fill="#FFFFFF" opacity="0.9"/>
+
+  <g>
+    <rect x="2571" y="316" width="282.0" height="108" rx="54" fill="url(#pill-gpt)" filter="url(#softglow)"/>
+    <rect x="2571" y="316" width="282.0" height="108" rx="54" fill="none" stroke="#FF8A1E" stroke-opacity="0.55" stroke-width="2"/>
+    <text x="2712" y="358" text-anchor="middle" font-size="30" fill="#FFFFFF" fill-opacity="0.82" letter-spacing="3">2024</text>
+    <text x="2712" y="406" text-anchor="middle" font-size="42" font-weight="bold" fill="#FFFFFF">GPT-4o</text>
+  </g>
+<circle cx="3020" cy="370" r="10" fill="#FFFFFF" opacity="0.9"/>
+
+  <g>
+    <rect x="2879" y="316" width="282.0" height="108" rx="54" fill="url(#pill-gpt)" filter="url(#softglow)"/>
+    <rect x="2879" y="316" width="282.0" height="108" rx="54" fill="none" stroke="#FF8A1E" stroke-opacity="0.55" stroke-width="2"/>
+    <text x="3020" y="358" text-anchor="middle" font-size="30" fill="#FFFFFF" fill-opacity="0.82" letter-spacing="3">2026</text>
+    <text x="3020" y="406" text-anchor="middle" font-size="33" font-weight="bold" fill="#FFFFFF">GPT-6.3 Astra</text>
+  </g>
+<path d="M 1140 940 C 1167 915, 1243 842, 1300 792 C 1357 743, 1386 670, 1480 645 C 1574 620, 1737 645, 1865 645 C 1993 645, 2122 645, 2250 645 C 2378 645, 2507 645, 2635 645 C 2763 645, 2956 645, 3020 645" fill="none" stroke="url(#branch-open)" stroke-width="6" stroke-linecap="round"/>
+<path d="M 1140 940 C 1167 915, 1243 842, 1300 792 C 1357 743, 1386 670, 1480 645 C 1574 620, 1737 645, 1865 645 C 1993 645, 2122 645, 2250 645 C 2378 645, 2507 645, 2635 645 C 2763 645, 2956 645, 3020 645" fill="none" stroke="#22C55E" stroke-width="18" stroke-linecap="round" opacity="0.12" filter="url(#blur30)"/>
+<text x="1310" y="553" font-size="46" font-weight="bold" fill="#4ADE80">开源家族 <tspan font-size="30" fill-opacity="0.75" letter-spacing="2">THE OPEN FAMILY</tspan></text>
+<circle cx="1480" cy="645" r="10" fill="#FFFFFF" opacity="0.9"/>
+
+  <g>
+    <rect x="1310" y="591" width="340" height="108" rx="54" fill="url(#pill-open)" filter="url(#softglow)"/>
+    <rect x="1310" y="591" width="340" height="108" rx="54" fill="none" stroke="#22C55E" stroke-opacity="0.55" stroke-width="2"/>
+    <text x="1480" y="633" text-anchor="middle" font-size="30" fill="#FFFFFF" fill-opacity="0.82" letter-spacing="3">2015</text>
+    <text x="1480" y="681" text-anchor="middle" font-size="42" font-weight="bold" fill="#FFFFFF">TensorFlow</text>
+  </g>
+<circle cx="1865" cy="645" r="10" fill="#FFFFFF" opacity="0.9"/>
+
+  <g>
+    <rect x="1695" y="591" width="340" height="108" rx="54" fill="url(#pill-open)" filter="url(#softglow)"/>
+    <rect x="1695" y="591" width="340" height="108" rx="54" fill="none" stroke="#22C55E" stroke-opacity="0.55" stroke-width="2"/>
+    <text x="1865" y="633" text-anchor="middle" font-size="30" fill="#FFFFFF" fill-opacity="0.82" letter-spacing="3">2023</text>
+    <text x="1865" y="681" text-anchor="middle" font-size="42" font-weight="bold" fill="#FFFFFF">LLaMA</text>
+  </g>
+<circle cx="2250" cy="645" r="10" fill="#FFFFFF" opacity="0.9"/>
+
+  <g>
+    <rect x="2080" y="591" width="340" height="108" rx="54" fill="url(#pill-open)" filter="url(#softglow)"/>
+    <rect x="2080" y="591" width="340" height="108" rx="54" fill="none" stroke="#22C55E" stroke-opacity="0.55" stroke-width="2"/>
+    <text x="2250" y="633" text-anchor="middle" font-size="30" fill="#FFFFFF" fill-opacity="0.82" letter-spacing="3">2023</text>
+    <text x="2250" y="681" text-anchor="middle" font-size="42" font-weight="bold" fill="#FFFFFF">Llama 2</text>
+  </g>
+<circle cx="2635" cy="645" r="10" fill="#FFFFFF" opacity="0.9"/>
+
+  <g>
+    <rect x="2465" y="591" width="340" height="108" rx="54" fill="url(#pill-open)" filter="url(#softglow)"/>
+    <rect x="2465" y="591" width="340" height="108" rx="54" fill="none" stroke="#22C55E" stroke-opacity="0.55" stroke-width="2"/>
+    <text x="2635" y="633" text-anchor="middle" font-size="30" fill="#FFFFFF" fill-opacity="0.82" letter-spacing="3">2025</text>
+    <text x="2635" y="681" text-anchor="middle" font-size="42" font-weight="bold" fill="#FFFFFF">DeepSeek-R1</text>
+  </g>
+<circle cx="3020" cy="645" r="10" fill="#FFFFFF" opacity="0.9"/>
+
+  <g>
+    <rect x="2850" y="591" width="340" height="108" rx="54" fill="url(#pill-open)" filter="url(#softglow)"/>
+    <rect x="2850" y="591" width="340" height="108" rx="54" fill="none" stroke="#22C55E" stroke-opacity="0.55" stroke-width="2"/>
+    <text x="3020" y="633" text-anchor="middle" font-size="30" fill="#FFFFFF" fill-opacity="0.82" letter-spacing="3">2026</text>
+    <text x="3020" y="681" text-anchor="middle" font-size="36" font-weight="bold" fill="#FFFFFF">Muse Spark Open</text>
+  </g>
+<path d="M 1140 940 C 1167 938, 1243 933, 1300 930 C 1357 927, 1386 922, 1480 920 C 1574 918, 1737 920, 1865 920 C 1993 920, 2122 920, 2250 920 C 2378 920, 2507 920, 2635 920 C 2763 920, 2956 920, 3020 920" fill="none" stroke="url(#branch-china)" stroke-width="6" stroke-linecap="round"/>
+<path d="M 1140 940 C 1167 938, 1243 933, 1300 930 C 1357 927, 1386 922, 1480 920 C 1574 918, 1737 920, 1865 920 C 1993 920, 2122 920, 2250 920 C 2378 920, 2507 920, 2635 920 C 2763 920, 2956 920, 3020 920" fill="none" stroke="#F43F5E" stroke-width="18" stroke-linecap="round" opacity="0.12" filter="url(#blur30)"/>
+<text x="1310" y="828" font-size="46" font-weight="bold" fill="#FB7185">中国家族 <tspan font-size="30" fill-opacity="0.75" letter-spacing="2">THE CHINA FAMILY</tspan></text>
+<circle cx="1480" cy="920" r="10" fill="#FFFFFF" opacity="0.9"/>
+
+  <g>
+    <rect x="1310" y="866" width="340" height="108" rx="54" fill="url(#pill-china)" filter="url(#softglow)"/>
+    <rect x="1310" y="866" width="340" height="108" rx="54" fill="none" stroke="#F43F5E" stroke-opacity="0.55" stroke-width="2"/>
+    <text x="1480" y="908" text-anchor="middle" font-size="30" fill="#FFFFFF" fill-opacity="0.82" letter-spacing="3">2023</text>
+    <text x="1480" y="956" text-anchor="middle" font-size="41" font-weight="bold" fill="#FFFFFF">文心一言 ERNIE</text>
+  </g>
+<circle cx="1865" cy="920" r="10" fill="#FFFFFF" opacity="0.9"/>
+
+  <g>
+    <rect x="1695" y="866" width="340" height="108" rx="54" fill="url(#pill-china)" filter="url(#softglow)"/>
+    <rect x="1695" y="866" width="340" height="108" rx="54" fill="none" stroke="#F43F5E" stroke-opacity="0.55" stroke-width="2"/>
+    <text x="1865" y="908" text-anchor="middle" font-size="30" fill="#FFFFFF" fill-opacity="0.82" letter-spacing="3">2023</text>
+    <text x="1865" y="956" text-anchor="middle" font-size="42" font-weight="bold" fill="#FFFFFF">通义千问 Qwen</text>
+  </g>
+<circle cx="2250" cy="920" r="10" fill="#FFFFFF" opacity="0.9"/>
+
+  <g>
+    <rect x="2080" y="866" width="340" height="108" rx="54" fill="url(#pill-china)" filter="url(#softglow)"/>
+    <rect x="2080" y="866" width="340" height="108" rx="54" fill="none" stroke="#F43F5E" stroke-opacity="0.55" stroke-width="2"/>
+    <text x="2250" y="908" text-anchor="middle" font-size="30" fill="#FFFFFF" fill-opacity="0.82" letter-spacing="3">2025</text>
+    <text x="2250" y="956" text-anchor="middle" font-size="42" font-weight="bold" fill="#FFFFFF">DeepSeek</text>
+  </g>
+<circle cx="2635" cy="920" r="10" fill="#FFFFFF" opacity="0.9"/>
+
+  <g>
+    <rect x="2465" y="866" width="340" height="108" rx="54" fill="url(#pill-china)" filter="url(#softglow)"/>
+    <rect x="2465" y="866" width="340" height="108" rx="54" fill="none" stroke="#F43F5E" stroke-opacity="0.55" stroke-width="2"/>
+    <text x="2635" y="908" text-anchor="middle" font-size="30" fill="#FFFFFF" fill-opacity="0.82" letter-spacing="3">2026</text>
+    <text x="2635" y="956" text-anchor="middle" font-size="42" font-weight="bold" fill="#FFFFFF">Kimi K3.1 Pro</text>
+  </g>
+<circle cx="3020" cy="920" r="10" fill="#FFFFFF" opacity="0.9"/>
+
+  <g>
+    <rect x="2850" y="866" width="340" height="108" rx="54" fill="url(#pill-china)" filter="url(#softglow)"/>
+    <rect x="2850" y="866" width="340" height="108" rx="54" fill="none" stroke="#F43F5E" stroke-opacity="0.55" stroke-width="2"/>
+    <text x="3020" y="908" text-anchor="middle" font-size="30" fill="#FFFFFF" fill-opacity="0.82" letter-spacing="3">2026</text>
+    <text x="3020" y="956" text-anchor="middle" font-size="42" font-weight="bold" fill="#FFFFFF">Qwen4-Max</text>
+  </g>
+<path d="M 1140 940 C 1167 961, 1243 1025, 1300 1068 C 1357 1110, 1386 1174, 1480 1195 C 1574 1216, 1737 1195, 1865 1195 C 1993 1195, 2122 1195, 2250 1195 C 2378 1195, 2507 1195, 2635 1195 C 2763 1195, 2956 1195, 3020 1195" fill="none" stroke="url(#branch-creative)" stroke-width="6" stroke-linecap="round"/>
+<path d="M 1140 940 C 1167 961, 1243 1025, 1300 1068 C 1357 1110, 1386 1174, 1480 1195 C 1574 1216, 1737 1195, 1865 1195 C 1993 1195, 2122 1195, 2250 1195 C 2378 1195, 2507 1195, 2635 1195 C 2763 1195, 2956 1195, 3020 1195" fill="none" stroke="#8B5CF6" stroke-width="18" stroke-linecap="round" opacity="0.12" filter="url(#blur30)"/>
+<text x="1310" y="1103" font-size="46" font-weight="bold" fill="#C084FC">创作家族 <tspan font-size="30" fill-opacity="0.75" letter-spacing="2">THE CREATIVE FAMILY</tspan></text>
+<circle cx="1480" cy="1195" r="10" fill="#FFFFFF" opacity="0.9"/>
+
+  <g>
+    <rect x="1310" y="1141" width="340" height="108" rx="54" fill="url(#pill-creative)" filter="url(#softglow)"/>
+    <rect x="1310" y="1141" width="340" height="108" rx="54" fill="none" stroke="#8B5CF6" stroke-opacity="0.55" stroke-width="2"/>
+    <text x="1480" y="1183" text-anchor="middle" font-size="30" fill="#FFFFFF" fill-opacity="0.82" letter-spacing="3">2014</text>
+    <text x="1480" y="1231" text-anchor="middle" font-size="42" font-weight="bold" fill="#FFFFFF">GAN</text>
+  </g>
+<circle cx="1865" cy="1195" r="10" fill="#FFFFFF" opacity="0.9"/>
+
+  <g>
+    <rect x="1695" y="1141" width="340" height="108" rx="54" fill="url(#pill-creative)" filter="url(#softglow)"/>
+    <rect x="1695" y="1141" width="340" height="108" rx="54" fill="none" stroke="#8B5CF6" stroke-opacity="0.55" stroke-width="2"/>
+    <text x="1865" y="1183" text-anchor="middle" font-size="30" fill="#FFFFFF" fill-opacity="0.82" letter-spacing="3">2021</text>
+    <text x="1865" y="1231" text-anchor="middle" font-size="42" font-weight="bold" fill="#FFFFFF">DALL·E · CLIP</text>
+  </g>
+<circle cx="2250" cy="1195" r="10" fill="#FFFFFF" opacity="0.9"/>
+
+  <g>
+    <rect x="2080" y="1141" width="340" height="108" rx="54" fill="url(#pill-creative)" filter="url(#softglow)"/>
+    <rect x="2080" y="1141" width="340" height="108" rx="54" fill="none" stroke="#8B5CF6" stroke-opacity="0.55" stroke-width="2"/>
+    <text x="2250" y="1183" text-anchor="middle" font-size="30" fill="#FFFFFF" fill-opacity="0.82" letter-spacing="3">2022</text>
+    <text x="2250" y="1231" text-anchor="middle" font-size="33" font-weight="bold" fill="#FFFFFF">Stable Diffusion</text>
+  </g>
+<circle cx="2635" cy="1195" r="10" fill="#FFFFFF" opacity="0.9"/>
+
+  <g>
+    <rect x="2465" y="1141" width="340" height="108" rx="54" fill="url(#pill-creative)" filter="url(#softglow)"/>
+    <rect x="2465" y="1141" width="340" height="108" rx="54" fill="none" stroke="#8B5CF6" stroke-opacity="0.55" stroke-width="2"/>
+    <text x="2635" y="1183" text-anchor="middle" font-size="30" fill="#FFFFFF" fill-opacity="0.82" letter-spacing="3">2024</text>
+    <text x="2635" y="1231" text-anchor="middle" font-size="42" font-weight="bold" fill="#FFFFFF">Sora</text>
+  </g>
+<circle cx="3020" cy="1195" r="10" fill="#FFFFFF" opacity="0.9"/>
+
+  <g>
+    <rect x="2850" y="1141" width="340" height="108" rx="54" fill="url(#pill-creative)" filter="url(#softglow)"/>
+    <rect x="2850" y="1141" width="340" height="108" rx="54" fill="none" stroke="#8B5CF6" stroke-opacity="0.55" stroke-width="2"/>
+    <text x="3020" y="1183" text-anchor="middle" font-size="30" fill="#FFFFFF" fill-opacity="0.82" letter-spacing="3">2026</text>
+    <text x="3020" y="1231" text-anchor="middle" font-size="36" font-weight="bold" fill="#FFFFFF">Genie 4 世界模型</text>
+  </g>
+<path d="M 1140 940 C 1167 984, 1243 1117, 1300 1205 C 1357 1293, 1399 1426, 1480 1470 C 1561 1514, 1685 1470, 1788 1470 C 1891 1470, 1993 1470, 2096 1470 C 2199 1470, 2301 1470, 2404 1470 C 2507 1470, 2609 1470, 2712 1470 C 2815 1470, 2969 1470, 3020 1470" fill="none" stroke="url(#branch-agents)" stroke-width="6" stroke-linecap="round"/>
+<path d="M 1140 940 C 1167 984, 1243 1117, 1300 1205 C 1357 1293, 1399 1426, 1480 1470 C 1561 1514, 1685 1470, 1788 1470 C 1891 1470, 1993 1470, 2096 1470 C 2199 1470, 2301 1470, 2404 1470 C 2507 1470, 2609 1470, 2712 1470 C 2815 1470, 2969 1470, 3020 1470" fill="none" stroke="#06B6D4" stroke-width="18" stroke-linecap="round" opacity="0.12" filter="url(#blur30)"/>
+<text x="1339" y="1378" font-size="46" font-weight="bold" fill="#22D3EE">智能体与科学 <tspan font-size="30" fill-opacity="0.75" letter-spacing="2">AGENTS &amp; SCIENCE</tspan></text>
+<circle cx="1480" cy="1470" r="10" fill="#FFFFFF" opacity="0.9"/>
+
+  <g>
+    <rect x="1339" y="1416" width="282.0" height="108" rx="54" fill="url(#pill-agents)" filter="url(#softglow)"/>
+    <rect x="1339" y="1416" width="282.0" height="108" rx="54" fill="none" stroke="#06B6D4" stroke-opacity="0.55" stroke-width="2"/>
+    <text x="1480" y="1458" text-anchor="middle" font-size="30" fill="#FFFFFF" fill-opacity="0.82" letter-spacing="3">2020</text>
+    <text x="1480" y="1506" text-anchor="middle" font-size="39" font-weight="bold" fill="#FFFFFF">AlphaFold 2</text>
+  </g>
+<circle cx="1788" cy="1470" r="10" fill="#FFFFFF" opacity="0.9"/>
+
+  <g>
+    <rect x="1647" y="1416" width="282.0" height="108" rx="54" fill="url(#pill-agents)" filter="url(#softglow)"/>
+    <rect x="1647" y="1416" width="282.0" height="108" rx="54" fill="none" stroke="#06B6D4" stroke-opacity="0.55" stroke-width="2"/>
+    <text x="1788" y="1458" text-anchor="middle" font-size="30" fill="#FFFFFF" fill-opacity="0.82" letter-spacing="3">2021</text>
+    <text x="1788" y="1506" text-anchor="middle" font-size="30" font-weight="bold" fill="#FFFFFF">GitHub Copilot</text>
+  </g>
+<circle cx="2096" cy="1470" r="10" fill="#FFFFFF" opacity="0.9"/>
+
+  <g>
+    <rect x="1955" y="1416" width="282.0" height="108" rx="54" fill="url(#pill-agents)" filter="url(#softglow)"/>
+    <rect x="1955" y="1416" width="282.0" height="108" rx="54" fill="none" stroke="#06B6D4" stroke-opacity="0.55" stroke-width="2"/>
+    <text x="2096" y="1458" text-anchor="middle" font-size="30" fill="#FFFFFF" fill-opacity="0.82" letter-spacing="3">2024</text>
+    <text x="2096" y="1506" text-anchor="middle" font-size="42" font-weight="bold" fill="#FFFFFF">诺贝尔奖 ×2</text>
+  </g>
+<circle cx="2404" cy="1470" r="10" fill="#FFFFFF" opacity="0.9"/>
+
+  <g>
+    <rect x="2263" y="1416" width="282.0" height="108" rx="54" fill="url(#pill-agents)" filter="url(#softglow)"/>
+    <rect x="2263" y="1416" width="282.0" height="108" rx="54" fill="none" stroke="#06B6D4" stroke-opacity="0.55" stroke-width="2"/>
+    <text x="2404" y="1458" text-anchor="middle" font-size="30" fill="#FFFFFF" fill-opacity="0.82" letter-spacing="3">2025</text>
+    <text x="2404" y="1506" text-anchor="middle" font-size="42" font-weight="bold" fill="#FFFFFF">智能体之年</text>
+  </g>
+<circle cx="2712" cy="1470" r="10" fill="#FFFFFF" opacity="0.9"/>
+
+  <g>
+    <rect x="2571" y="1416" width="282.0" height="108" rx="54" fill="url(#pill-agents)" filter="url(#softglow)"/>
+    <rect x="2571" y="1416" width="282.0" height="108" rx="54" fill="none" stroke="#06B6D4" stroke-opacity="0.55" stroke-width="2"/>
+    <text x="2712" y="1458" text-anchor="middle" font-size="30" fill="#FFFFFF" fill-opacity="0.82" letter-spacing="3">2026</text>
+    <text x="2712" y="1506" text-anchor="middle" font-size="33" font-weight="bold" fill="#FFFFFF">AlphaGenome 2</text>
+  </g>
+<circle cx="3020" cy="1470" r="10" fill="#FFFFFF" opacity="0.9"/>
+
+  <g>
+    <rect x="2879" y="1416" width="282.0" height="108" rx="54" fill="url(#pill-agents)" filter="url(#softglow)"/>
+    <rect x="2879" y="1416" width="282.0" height="108" rx="54" fill="none" stroke="#06B6D4" stroke-opacity="0.55" stroke-width="2"/>
+    <text x="3020" y="1458" text-anchor="middle" font-size="30" fill="#FFFFFF" fill-opacity="0.82" letter-spacing="3">2026</text>
+    <text x="3020" y="1506" text-anchor="middle" font-size="42" font-weight="bold" fill="#FFFFFF">Muse 智能体</text>
+  </g>
+<circle cx="1140" cy="940" r="330" fill="url(#coreGlow)"/>
+<circle cx="1140" cy="940" r="165" fill="url(#coreBall)" filter="url(#softglow)"/>
+<circle cx="1140" cy="940" r="165" fill="none" stroke="#FFF1F2" stroke-opacity="0.6" stroke-width="2"/>
+<text x="1140" y="910" text-anchor="middle" font-size="32" fill="#FFFFFF" fill-opacity="0.92" letter-spacing="3">2017 · THE BIG BANG</text>
+<text x="1140" y="966" text-anchor="middle" font-size="44" font-weight="bold" fill="#FFFFFF" letter-spacing="1">TRANSFORMER</text>
+<text x="1140" y="1014" text-anchor="middle" font-size="29" fill="#FFFFFF" fill-opacity="0.9">Attention Is All You Need</text>
+<text x="1030" y="1168" text-anchor="middle" font-size="34" fill="#FDA4AF">大爆炸 · 一篇论文，万物由此生</text>
+<line x1="180" y1="1835" x2="3020" y2="1835" stroke="#475569" stroke-width="2"/>
+<circle cx="180" cy="1835" r="7" fill="#F59E0B"/>
+<text x="180" y="1879" text-anchor="middle" font-size="28" fill="#94A3B8">1950</text>
+<text x="180" y="1919" text-anchor="middle" font-size="30" fill="#E2E8F0">萌芽</text>
+<circle cx="653" cy="1835" r="7" fill="#F59E0B"/>
+<text x="653" y="1879" text-anchor="middle" font-size="28" fill="#94A3B8">1980</text>
+<text x="653" y="1919" text-anchor="middle" font-size="30" fill="#E2E8F0">探索与寒冬</text>
+<circle cx="1127" cy="1835" r="7" fill="#F59E0B"/>
+<text x="1127" y="1879" text-anchor="middle" font-size="28" fill="#94A3B8">2006</text>
+<text x="1127" y="1919" text-anchor="middle" font-size="30" fill="#E2E8F0">机器学习崛起</text>
+<circle cx="1600" cy="1835" r="7" fill="#F59E0B"/>
+<text x="1600" y="1879" text-anchor="middle" font-size="28" fill="#94A3B8">2016</text>
+<text x="1600" y="1919" text-anchor="middle" font-size="30" fill="#E2E8F0">爆发前夜</text>
+<circle cx="2073" cy="1835" r="7" fill="#F59E0B"/>
+<text x="2073" y="1879" text-anchor="middle" font-size="28" fill="#94A3B8">2022</text>
+<text x="2073" y="1919" text-anchor="middle" font-size="30" fill="#E2E8F0">生成式爆发</text>
+<circle cx="2547" cy="1835" r="7" fill="#F59E0B"/>
+<text x="2547" y="1879" text-anchor="middle" font-size="28" fill="#94A3B8">2025</text>
+<text x="2547" y="1919" text-anchor="middle" font-size="30" fill="#E2E8F0">智能体时代</text>
+<circle cx="3020" cy="1835" r="7" fill="#F59E0B"/>
+<text x="3020" y="1879" text-anchor="middle" font-size="28" fill="#94A3B8">2026</text>
+<text x="3020" y="1919" text-anchor="middle" font-size="30" fill="#E2E8F0">个人智能体时代</text>
+<text x="1600.0" y="1978" text-anchor="middle" font-size="36" fill="#CBD5E1" fill-opacity="0.85">Stay hungry. Stay foolish.　—　AI-means-love · 111 milestones, 1950–2026</text>
 </svg>
