@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AI-means-love — 人工智能发展史 · A Chronicle of AI</title>
+<title>AI-means-love — A Chronicle of AI</title>
 <meta name="description" content="AI 谐音「爱」。一部记录人工智能发展史、并追问它为普通人带来什么的编年史。AI sounds like love: a chronicle of artificial intelligence and the good it brings.">
 <style>
   /* ---------- 设计令牌：克制、单一强调色、深浅自适应 ---------- */
@@ -189,19 +189,18 @@
 <div class="wrap">
 
   <header>
-    <p class="kicker">AI · 爱 · Love</p>
+    <p class="kicker">AI · Love</p>
     <h1>AI-means-<span class="love">love</span></h1>
-    <p class="tagline" id="tagline">AI 谐音「爱」——记录人工智能走过的路，也追问它为普通人带来了什么。</p>
-    <p class="tagline-en" id="taglineEn">AI sounds like “love” in Chinese: a chronicle of artificial intelligence, and of the good it brings to ordinary lives.</p>
+    <p class="tagline" id="tagline">AI sounds like “love” in Chinese: a chronicle of artificial intelligence, and of the good it brings to ordinary lives.</p>
     <p class="root"><em>Stay hungry. Stay foolish.</em> · <em>Simplicity is the ultimate sophistication.</em></p>
   </header>
 
   <!-- 统计：数字由 JS 从 data/events.json 动态填充 -->
   <section class="stats" aria-label="statistics">
-    <div class="stat"><b id="statCount">–</b><span id="statCountLabel">编年条目</span></div>
-    <div class="stat"><b id="statYears">–</b><span id="statYearsLabel">覆盖年份</span></div>
-    <div class="stat"><b>10</b><span id="statLangsLabel">语言版本</span></div>
-    <div class="stat"><b id="statUpdated">–</b><span id="statUpdatedLabel">最近更新</span></div>
+    <div class="stat"><b id="statCount">–</b><span id="statCountLabel">milestones</span></div>
+    <div class="stat"><b id="statYears">–</b><span id="statYearsLabel">years covered</span></div>
+    <div class="stat"><b>10</b><span id="statLangsLabel">languages</span></div>
+    <div class="stat"><b id="statUpdated">–</b><span id="statUpdatedLabel">last updated</span></div>
   </section>
 
   <!-- 工具栏：搜索 / 年份 / 语言切换 / 时代筛选 -->
@@ -212,19 +211,19 @@
         <input id="search" type="search" autocomplete="off">
       </label>
       <select id="yearSelect" aria-label="year"></select>
-      <button class="lang-btn" id="langBtn" type="button">EN</button>
+      <button class="lang-btn" id="langBtn" type="button">中文</button>
     </div>
     <div class="chips" id="eraChips"></div>
     <p class="result-line" id="resultLine"></p>
   </section>
 
   <main id="main">
-    <p class="empty" id="loading">正在加载编年史…</p>
+    <p class="empty" id="loading">Loading the chronicle…</p>
   </main>
 
   <footer>
     <p class="root-line">Stay hungry. Stay foolish.</p>
-    <p id="footerNote">每一条记录，都回答两个问题：发生了什么，以及——它带来的善。</p>
+    <p id="footerNote">Every entry answers two questions: what happened, and the good it brings.</p>
     <p><a href="https://github.com/tssc/AI-means-love" target="_blank" rel="noopener">github.com/tssc/AI-means-love</a></p>
   </footer>
 
@@ -282,7 +281,7 @@ const ERA_EN = {
 };
 
 /* ---------- 状态 ---------- */
-let lang = "zh";            // 界面语言：zh | en
+let lang = "en";            // UI language: en | zh
 let events = [];            // 全部条目
 let activeEra = "";         // "" = 全部
 let activeYear = "";        // "" = 全部
@@ -291,7 +290,7 @@ let query = "";
 /* ---------- DOM ---------- */
 const $ = (id) => document.getElementById(id);
 const els = {
-  tagline: $("tagline"), taglineEn: $("taglineEn"),
+  tagline: $("tagline"),
   statCount: $("statCount"), statYears: $("statYears"), statUpdated: $("statUpdated"),
   statCountLabel: $("statCountLabel"), statYearsLabel: $("statYearsLabel"),
   statLangsLabel: $("statLangsLabel"), statUpdatedLabel: $("statUpdatedLabel"),
@@ -427,7 +426,6 @@ function applyLang() {
   const t = I18N[lang];
   document.documentElement.lang = lang === "en" ? "en" : "zh-CN";
   els.tagline.textContent = t.tagline;
-  els.taglineEn.textContent = t.taglineEn;
   els.statCountLabel.textContent = t.statCount;
   els.statYearsLabel.textContent = t.statYears;
   els.statLangsLabel.textContent = t.statLangs;
